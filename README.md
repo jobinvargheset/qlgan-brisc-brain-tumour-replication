@@ -1,6 +1,6 @@
 # Quantum-latent GAN augmentation for brain tumour MRI classification: a parameter-matched two-stage replication (BRISC 2025)
 
-<!-- DOI badge goes here after the v1.0.0 release -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25031246.svg)](https://doi.org/10.5281/zenodo.25031246)
 
 Code and results for the article
 
