@@ -1,0 +1,48 @@
+Real-only v2 - v1 accuracy, per unit (points):
+fraction  0.05  0.10  0.25  1.00
+seed                            
+0         -0.4  -0.3  -0.2  -0.9
+1         -2.6   0.0  -0.5  -0.6
+2         -1.6  -1.7  -0.6   0.3
+3         -0.2  -0.4  -0.4   0.4
+4          1.7   1.1  -1.3   2.6
+identical 1/20 | mean |diff| 0.89 | max |diff| 2.60 | SD 1.17 points
+Real-only test predictions identical between runs: mean 0.950, min 0.884
+
+Augmented minus Real-only accuracy (points) and wins out of 5, v1 vs v2:
+                    diff_pts       wins     
+version                   v1    v2   v1   v2
+fraction generator                          
+0.05     +Classical    -1.42 -0.82  1.0  1.0
+         +Quantum      -1.80 -2.20  0.0  1.0
+0.10     +Classical    -4.74 -0.24  0.0  2.0
+         +Quantum      -0.82 -1.50  2.0  1.0
+0.25     +Classical    -1.96 -0.78  1.0  0.0
+         +Quantum      -0.92 -1.04  1.0  1.0
+1.00     +Classical     0.30 -0.16  3.0  1.0
+         +Quantum       0.82 -0.08  4.0  3.0
+
+Generator diagnostics v1 vs v2:
+                    class_fidelity        pixel_std        global_ssim       
+version                         v1     v2        v1     v2          v1     v2
+fraction generator                                                           
+0.05     +Classical          0.248  0.299     0.042  0.230       0.904  0.558
+         +Quantum            0.219  0.316     0.037  0.219       0.922  0.591
+0.10     +Classical          0.252  0.267     0.031  0.210       0.927  0.554
+         +Quantum            0.258  0.285     0.028  0.199       0.930  0.595
+0.25     +Classical          0.250  0.357     0.023  0.194       0.943  0.592
+         +Quantum            0.230  0.406     0.021  0.176       0.933  0.640
+1.00     +Classical          0.259  0.367     0.067  0.181       0.944  0.624
+         +Quantum            0.227  0.417     0.056  0.163       0.953  0.664
+
+VAE reconstruction of test images (v2):
+         recon_fidelity_test        recon_mse_test       
+                        mean    std           mean    std
+fraction                                                 
+0.05                   0.200  0.093          0.072  0.006
+0.10                   0.159  0.015          0.052  0.004
+0.25                   0.286  0.044          0.037  0.001
+1.00                   0.418  0.064          0.026  0.003
+
+Test class shares (glioma, meningioma, no_tumor, pituitary): [0.254, 0.306, 0.14, 0.3]
+ok

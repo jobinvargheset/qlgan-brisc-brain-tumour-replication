@@ -1,0 +1,138 @@
+{
+ "0.05 +Quantum": {
+  "n": 1200,
+  "fidelity": 0.2874999940395355,
+  "pred_counts": {
+   "glioma": 633,
+   "meningioma": 567,
+   "no_tumor": 0,
+   "pituitary": 0
+  },
+  "pix_std_per_class": [
+   0.02352241985499859,
+   0.021497447043657303,
+   0.022112330421805382,
+   0.017193444073200226
+  ],
+  "between_class_mean_diff": 0.1357409805059433
+ },
+ "0.05 +Classical": {
+  "n": 1200,
+  "fidelity": 0.24916666746139526,
+  "pred_counts": {
+   "glioma": 698,
+   "meningioma": 502,
+   "no_tumor": 0,
+   "pituitary": 0
+  },
+  "pix_std_per_class": [
+   0.05569913610816002,
+   0.042622219771146774,
+   0.05312521010637283,
+   0.06088392436504364
+  ],
+  "between_class_mean_diff": 0.0623193085193634
+ },
+ "0.10 +Quantum": {
+  "n": 1200,
+  "fidelity": 0.25,
+  "pred_counts": {
+   "glioma": 0,
+   "meningioma": 1200,
+   "no_tumor": 0,
+   "pituitary": 0
+  },
+  "pix_std_per_class": [
+   0.008154366165399551,
+   0.009749073535203934,
+   0.01425781100988388,
+   0.010482399724423885
+  ],
+  "between_class_mean_diff": 0.04095897451043129
+ },
+ "0.10 +Classical": {
+  "n": 1200,
+  "fidelity": 0.25,
+  "pred_counts": {
+   "glioma": 0,
+   "meningioma": 1200,
+   "no_tumor": 0,
+   "pituitary": 0
+  },
+  "pix_std_per_class": [
+   0.03284654766321182,
+   0.025774598121643066,
+   0.03568367660045624,
+   0.03697451949119568
+  ],
+  "between_class_mean_diff": 0.024613313376903534
+ },
+ "0.25 +Quantum": {
+  "n": 1200,
+  "fidelity": 0.2641666531562805,
+  "pred_counts": {
+   "glioma": 0,
+   "meningioma": 811,
+   "no_tumor": 389,
+   "pituitary": 0
+  },
+  "pix_std_per_class": [
+   0.0084038395434618,
+   0.00840411614626646,
+   0.007594642695039511,
+   0.0076430123299360275
+  ],
+  "between_class_mean_diff": 0.02542473003268242
+ },
+ "0.25 +Classical": {
+  "n": 1200,
+  "fidelity": 0.2658333480358124,
+  "pred_counts": {
+   "glioma": 0,
+   "meningioma": 643,
+   "no_tumor": 557,
+   "pituitary": 0
+  },
+  "pix_std_per_class": [
+   0.013476893305778503,
+   0.019769374281167984,
+   0.015284810215234756,
+   0.01746077463030815
+  ],
+  "between_class_mean_diff": 0.007880417630076408
+ },
+ "1.00 +Quantum": {
+  "n": 1200,
+  "fidelity": 0.25,
+  "pred_counts": {
+   "glioma": 0,
+   "meningioma": 1200,
+   "no_tumor": 0,
+   "pituitary": 0
+  },
+  "pix_std_per_class": [
+   0.01875232718884945,
+   0.021660616621375084,
+   0.032085247337818146,
+   0.02127368003129959
+  ],
+  "between_class_mean_diff": 0.11226955056190491
+ },
+ "1.00 +Classical": {
+  "n": 1200,
+  "fidelity": 0.2541666626930237,
+  "pred_counts": {
+   "glioma": 21,
+   "meningioma": 1179,
+   "no_tumor": 0,
+   "pituitary": 0
+  },
+  "pix_std_per_class": [
+   0.051415495574474335,
+   0.051762666553258896,
+   0.06099824234843254,
+   0.06846942007541656
+  ],
+  "between_class_mean_diff": 0.0359959676861763
+ }
+}

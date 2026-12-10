@@ -1,0 +1,11 @@
+,,diff_pts,diff_pts,wins,wins
+version,,v1,v2,v1,v2
+fraction,generator,,,,
+0.05,+Classical,-1.42,-0.82,1.0,1.0
+0.05,+Quantum,-1.8,-2.2,0.0,1.0
+0.1,+Classical,-4.74,-0.24,0.0,2.0
+0.1,+Quantum,-0.82,-1.5,2.0,1.0
+0.25,+Classical,-1.96,-0.78,1.0,0.0
+0.25,+Quantum,-0.92,-1.04,1.0,1.0
+1.0,+Classical,0.3,-0.16,3.0,1.0
+1.0,+Quantum,0.82,-0.08,4.0,3.0

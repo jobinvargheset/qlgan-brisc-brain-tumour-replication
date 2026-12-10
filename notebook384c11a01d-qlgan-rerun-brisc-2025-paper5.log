@@ -1,0 +1,535 @@
+[{"stream_name":"stderr","time":7.881130745,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.881195191,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.881201776,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.881205666,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.486427525,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.486480305,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.486486241,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.486490238,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.237506531,"data":"device cuda \n"}
+,{"stream_name":"stdout","time":30.219590746,"data":"train pool 4000 | val 1000 | test 1000 | classes ['glioma', 'meningioma', 'no_tumor', 'pituitary']\n"}
+,{"stream_name":"stdout","time":30.219626531,"data":"label\n"}
+,{"stream_name":"stdout","time":30.219630625,"data":"meningioma    306\n"}
+,{"stream_name":"stdout","time":30.219633401,"data":"pituitary     300\n"}
+,{"stream_name":"stdout","time":30.219635989,"data":"glioma        254\n"}
+,{"stream_name":"stdout","time":30.219638904,"data":"no_tumor      140\n"}
+,{"stream_name":"stdout","time":52.204101385,"data":"PennyLane vs state-vector simulator: max |difference| = 4.17e-07\n"}
+,{"stream_name":"stdout","time":52.4040238,"data":"\n"}
+,{"stream_name":"stdout","time":52.404075749,"data":"=== fraction 0.05 | seed 0 ===\n"}
+,{"stream_name":"stdout","time":57.822455282,"data":"    VAE epoch 1: loss 4224642.7\n"}
+,{"stream_name":"stdout","time":58.484812643,"data":"    VAE epoch 2: loss 3155.3\n"}
+,{"stream_name":"stdout","time":59.221744805,"data":"    VAE epoch 3: loss 2792.6\n"}
+,{"stream_name":"stdout","time":59.859291588,"data":"    VAE epoch 4: loss 2672.0\n"}
+,{"stream_name":"stdout","time":60.523503131,"data":"    VAE epoch 5: loss 2251.5\n"}
+,{"stream_name":"stdout","time":61.34220157,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":63.355142697,"data":"    GAN epoch 1: D 1.449  G -0.210\n"}
+,{"stream_name":"stdout","time":63.723355053,"data":"    GAN epoch 2: D -0.658  G 0.078\n"}
+,{"stream_name":"stdout","time":64.0868518,"data":"    GAN epoch 3: D -1.625  G 0.414\n"}
+,{"stream_name":"stdout","time":64.45582844,"data":"    GAN epoch 4: D -2.147  G 0.740\n"}
+,{"stream_name":"stdout","time":64.848735529,"data":"    GAN epoch 5: D -2.712  G 1.069\n"}
+,{"stream_name":"stdout","time":64.848774772,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":64.8487821,"data":"    GAN epoch 1: D 2.737  G 0.013\n"}
+,{"stream_name":"stdout","time":65.136798821,"data":"    GAN epoch 2: D 0.065  G 0.262\n"}
+,{"stream_name":"stdout","time":65.13683919,"data":"    GAN epoch 3: D -1.306  G 0.609\n"}
+,{"stream_name":"stdout","time":65.420826885,"data":"    GAN epoch 4: D -2.030  G 0.926\n"}
+,{"stream_name":"stdout","time":65.4208645,"data":"    GAN epoch 5: D -2.540  G 1.197\n"}
+,{"stream_name":"stdout","time":66.612658315,"data":"Downloading: \"https://download.pytorch.org/models/resnet18-f37072fd.pth\" to /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth\n"}
+,{"stream_name":"stderr","time":66.613704469,"data":"\r  0%|          | 0.00/44.7M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":66.716109438,"data":"\r  0%|          | 0.00/44.7M [00:00\u003c?, ?B/s]\r 43%|████▎     | 19.2M/44.7M [00:00\u003c00:00, 201MB/s]\n"}
+,{"stream_name":"stderr","time":66.822896016,"data":"\r 43%|████▎     | 19.2M/44.7M [00:00\u003c00:00, 201MB/s]\r 86%|████████▌ | 38.5M/44.7M [00:00\u003c00:00, 192MB/s]\n"}
+,{"stream_name":"stderr","time":66.8502149,"data":"\r 86%|████████▌ | 38.5M/44.7M [00:00\u003c00:00, 192MB/s]\r100%|██████████| 44.7M/44.7M [00:00\u003c00:00, 198MB/s]\n"}
+,{"stream_name":"stderr","time":66.916200039,"data":"\r100%|██████████| 44.7M/44.7M [00:00\u003c00:00, 198MB/s]\n"}
+,{"stream_name":"stderr","time":66.916231837,"data":"\n"}
+,{"stream_name":"stderr","time":66.916235518,"data":"\n"}
+,{"stream_name":"stdout","time":163.75812342,"data":"  Real-only   val 0.9070 | test acc 0.8090 macro-F1 0.8014 AUC 0.9574\n"}
+,{"stream_name":"stdout","time":246.839233339,"data":"  +Classical  val 0.8820 | test acc 0.7920 macro-F1 0.7951 AUC 0.9468\n"}
+,{"stream_name":"stdout","time":326.511798265,"data":"  +Quantum    val 0.8930 | test acc 0.7830 macro-F1 0.7772 AUC 0.9529\n"}
+,{"stream_name":"stdout","time":326.511833346,"data":"  unit done in 4.6 min\n"}
+,{"stream_name":"stdout","time":326.511844176,"data":"\n"}
+,{"stream_name":"stdout","time":326.511862147,"data":"=== fraction 0.05 | seed 1 ===\n"}
+,{"stream_name":"stdout","time":327.666227126,"data":"    VAE epoch 1: loss 4329.5\n"}
+,{"stream_name":"stdout","time":328.46266636,"data":"    VAE epoch 2: loss 2296.7\n"}
+,{"stream_name":"stdout","time":329.264633293,"data":"    VAE epoch 3: loss 1711.3\n"}
+,{"stream_name":"stdout","time":330.065731384,"data":"    VAE epoch 4: loss 1545.3\n"}
+,{"stream_name":"stdout","time":330.812705376,"data":"    VAE epoch 5: loss 1419.4\n"}
+,{"stream_name":"stdout","time":331.679354851,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":332.057532045,"data":"    GAN epoch 1: D 5.000  G -0.069\n"}
+,{"stream_name":"stdout","time":332.458133146,"data":"    GAN epoch 2: D 2.470  G 0.262\n"}
+,{"stream_name":"stdout","time":332.827390139,"data":"    GAN epoch 3: D 0.431  G 0.613\n"}
+,{"stream_name":"stdout","time":333.194100592,"data":"    GAN epoch 4: D -1.571  G 0.992\n"}
+,{"stream_name":"stdout","time":333.562332313,"data":"    GAN epoch 5: D -2.763  G 1.369\n"}
+,{"stream_name":"stdout","time":333.562371363,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":333.562406427,"data":"    GAN epoch 1: D 4.852  G 0.361\n"}
+,{"stream_name":"stdout","time":333.8513134,"data":"    GAN epoch 2: D 1.812  G 0.730\n"}
+,{"stream_name":"stdout","time":333.851343843,"data":"    GAN epoch 3: D -0.342  G 1.174\n"}
+,{"stream_name":"stdout","time":334.137714831,"data":"    GAN epoch 4: D -1.965  G 1.577\n"}
+,{"stream_name":"stdout","time":334.137748309,"data":"    GAN epoch 5: D -3.054  G 1.888\n"}
+,{"stream_name":"stdout","time":433.360123149,"data":"  Real-only   val 0.9010 | test acc 0.8190 macro-F1 0.8190 AUC 0.9687\n"}
+,{"stream_name":"stdout","time":515.59492985,"data":"  +Classical  val 0.8800 | test acc 0.8540 macro-F1 0.8632 AUC 0.9649\n"}
+,{"stream_name":"stdout","time":593.534667585,"data":"  +Quantum    val 0.8480 | test acc 0.8020 macro-F1 0.8168 AUC 0.9520\n"}
+,{"stream_name":"stdout","time":593.534712101,"data":"  unit done in 4.5 min\n"}
+,{"stream_name":"stdout","time":593.534718433,"data":"\n"}
+,{"stream_name":"stdout","time":593.534739682,"data":"=== fraction 0.05 | seed 2 ===\n"}
+,{"stream_name":"stdout","time":594.522134873,"data":"    VAE epoch 1: loss 4842.9\n"}
+,{"stream_name":"stdout","time":595.185602447,"data":"    VAE epoch 2: loss 3099.0\n"}
+,{"stream_name":"stdout","time":595.881289433,"data":"    VAE epoch 3: loss 1978.1\n"}
+,{"stream_name":"stdout","time":596.571927781,"data":"    VAE epoch 4: loss 1697.3\n"}
+,{"stream_name":"stdout","time":597.227009016,"data":"    VAE epoch 5: loss 1603.3\n"}
+,{"stream_name":"stdout","time":598.064970322,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":598.439486261,"data":"    GAN epoch 1: D 2.532  G 0.079\n"}
+,{"stream_name":"stdout","time":598.813443061,"data":"    GAN epoch 2: D 0.131  G 0.525\n"}
+,{"stream_name":"stdout","time":599.182233219,"data":"    GAN epoch 3: D -1.509  G 0.907\n"}
+,{"stream_name":"stdout","time":599.551995755,"data":"    GAN epoch 4: D -2.613  G 1.280\n"}
+,{"stream_name":"stdout","time":599.920801675,"data":"    GAN epoch 5: D -3.531  G 1.636\n"}
+,{"stream_name":"stdout","time":599.920846257,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":599.92085201,"data":"    GAN epoch 1: D 3.709  G 0.642\n"}
+,{"stream_name":"stdout","time":600.202692832,"data":"    GAN epoch 2: D 1.356  G 1.036\n"}
+,{"stream_name":"stdout","time":600.202732196,"data":"    GAN epoch 3: D -0.392  G 1.457\n"}
+,{"stream_name":"stdout","time":600.478008144,"data":"    GAN epoch 4: D -1.729  G 1.772\n"}
+,{"stream_name":"stdout","time":600.478084862,"data":"    GAN epoch 5: D -2.694  G 2.014\n"}
+,{"stream_name":"stdout","time":694.537274962,"data":"  Real-only   val 0.9090 | test acc 0.8400 macro-F1 0.8395 AUC 0.9652\n"}
+,{"stream_name":"stdout","time":776.009700662,"data":"  +Classical  val 0.8970 | test acc 0.8190 macro-F1 0.8149 AUC 0.9576\n"}
+,{"stream_name":"stdout","time":853.381749418,"data":"  +Quantum    val 0.8990 | test acc 0.8360 macro-F1 0.8372 AUC 0.9675\n"}
+,{"stream_name":"stdout","time":853.381788497,"data":"  unit done in 4.3 min\n"}
+,{"stream_name":"stdout","time":853.381793886,"data":"\n"}
+,{"stream_name":"stdout","time":853.381798487,"data":"=== fraction 0.05 | seed 3 ===\n"}
+,{"stream_name":"stdout","time":854.412699721,"data":"    VAE epoch 1: loss 7099.7\n"}
+,{"stream_name":"stdout","time":855.106683978,"data":"    VAE epoch 2: loss 4087.3\n"}
+,{"stream_name":"stdout","time":855.793518646,"data":"    VAE epoch 3: loss 3050.3\n"}
+,{"stream_name":"stdout","time":856.4920001,"data":"    VAE epoch 4: loss 2190.1\n"}
+,{"stream_name":"stdout","time":857.200753494,"data":"    VAE epoch 5: loss 2012.7\n"}
+,{"stream_name":"stdout","time":858.011533308,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":858.383697298,"data":"    GAN epoch 1: D 1.094  G -0.430\n"}
+,{"stream_name":"stdout","time":858.75908419,"data":"    GAN epoch 2: D -0.599  G -0.023\n"}
+,{"stream_name":"stdout","time":859.128442454,"data":"    GAN epoch 3: D -1.384  G 0.357\n"}
+,{"stream_name":"stdout","time":859.495703963,"data":"    GAN epoch 4: D -1.905  G 0.670\n"}
+,{"stream_name":"stdout","time":859.869307245,"data":"    GAN epoch 5: D -2.294  G 0.890\n"}
+,{"stream_name":"stdout","time":859.869349474,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":859.869356292,"data":"    GAN epoch 1: D 0.840  G -0.249\n"}
+,{"stream_name":"stdout","time":860.152025726,"data":"    GAN epoch 2: D -0.637  G 0.062\n"}
+,{"stream_name":"stdout","time":860.152086072,"data":"    GAN epoch 3: D -1.314  G 0.400\n"}
+,{"stream_name":"stdout","time":860.425418307,"data":"    GAN epoch 4: D -1.770  G 0.741\n"}
+,{"stream_name":"stdout","time":860.425458913,"data":"    GAN epoch 5: D -2.108  G 0.953\n"}
+,{"stream_name":"stdout","time":954.779465111,"data":"  Real-only   val 0.9090 | test acc 0.8590 macro-F1 0.8571 AUC 0.9732\n"}
+,{"stream_name":"stdout","time":1037.070198892,"data":"  +Classical  val 0.9030 | test acc 0.8090 macro-F1 0.8089 AUC 0.9486\n"}
+,{"stream_name":"stdout","time":1114.671572881,"data":"  +Quantum    val 0.8920 | test acc 0.8400 macro-F1 0.8429 AUC 0.9629\n"}
+,{"stream_name":"stdout","time":1114.671643237,"data":"  unit done in 4.4 min\n"}
+,{"stream_name":"stdout","time":1114.671651573,"data":"\n"}
+,{"stream_name":"stdout","time":1114.671656972,"data":"=== fraction 0.05 | seed 4 ===\n"}
+,{"stream_name":"stdout","time":1115.667194677,"data":"    VAE epoch 1: loss 8617.9\n"}
+,{"stream_name":"stdout","time":1116.397799511,"data":"    VAE epoch 2: loss 2584.8\n"}
+,{"stream_name":"stdout","time":1117.069320435,"data":"    VAE epoch 3: loss 2093.1\n"}
+,{"stream_name":"stdout","time":1117.760378413,"data":"    VAE epoch 4: loss 1845.6\n"}
+,{"stream_name":"stdout","time":1118.428668265,"data":"    VAE epoch 5: loss 1662.7\n"}
+,{"stream_name":"stdout","time":1119.247666455,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":1119.624987925,"data":"    GAN epoch 1: D 0.292  G 0.268\n"}
+,{"stream_name":"stdout","time":1119.992931135,"data":"    GAN epoch 2: D -0.814  G 0.566\n"}
+,{"stream_name":"stdout","time":1120.359626391,"data":"    GAN epoch 3: D -1.616  G 0.847\n"}
+,{"stream_name":"stdout","time":1120.727388298,"data":"    GAN epoch 4: D -2.150  G 1.063\n"}
+,{"stream_name":"stdout","time":1121.092086618,"data":"    GAN epoch 5: D -2.576  G 1.261\n"}
+,{"stream_name":"stdout","time":1121.092125928,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":1121.092132273,"data":"    GAN epoch 1: D 0.357  G 0.239\n"}
+,{"stream_name":"stdout","time":1121.370459957,"data":"    GAN epoch 2: D -1.046  G 0.504\n"}
+,{"stream_name":"stdout","time":1121.370488173,"data":"    GAN epoch 3: D -1.711  G 0.791\n"}
+,{"stream_name":"stdout","time":1121.65498182,"data":"    GAN epoch 4: D -2.121  G 1.035\n"}
+,{"stream_name":"stdout","time":1121.65501094,"data":"    GAN epoch 5: D -2.452  G 1.239\n"}
+,{"stream_name":"stdout","time":1215.675546685,"data":"  Real-only   val 0.8800 | test acc 0.7980 macro-F1 0.7932 AUC 0.9463\n"}
+,{"stream_name":"stdout","time":1297.867753677,"data":"  +Classical  val 0.8710 | test acc 0.7800 macro-F1 0.7725 AUC 0.9394\n"}
+,{"stream_name":"stdout","time":1375.995396111,"data":"  +Quantum    val 0.8690 | test acc 0.7740 macro-F1 0.7687 AUC 0.9457\n"}
+,{"stream_name":"stdout","time":1375.995439994,"data":"  unit done in 4.4 min\n"}
+,{"stream_name":"stdout","time":1375.995446304,"data":"\n"}
+,{"stream_name":"stdout","time":1375.995450879,"data":"=== fraction 0.10 | seed 0 ===\n"}
+,{"stream_name":"stdout","time":1377.629924515,"data":"    VAE epoch 1: loss 393489.5\n"}
+,{"stream_name":"stdout","time":1378.895261185,"data":"    VAE epoch 2: loss 2808.7\n"}
+,{"stream_name":"stdout","time":1380.146401431,"data":"    VAE epoch 3: loss 2049.5\n"}
+,{"stream_name":"stdout","time":1381.450521881,"data":"    VAE epoch 4: loss 1765.4\n"}
+,{"stream_name":"stdout","time":1382.800378655,"data":"    VAE epoch 5: loss 1649.2\n"}
+,{"stream_name":"stdout","time":1384.154725871,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":1384.894002362,"data":"    GAN epoch 1: D 0.425  G -0.119\n"}
+,{"stream_name":"stdout","time":1385.628417594,"data":"    GAN epoch 2: D -1.380  G 0.374\n"}
+,{"stream_name":"stdout","time":1386.353706611,"data":"    GAN epoch 3: D -2.103  G 0.802\n"}
+,{"stream_name":"stdout","time":1387.079989348,"data":"    GAN epoch 4: D -2.536  G 1.151\n"}
+,{"stream_name":"stdout","time":1387.813181894,"data":"    GAN epoch 5: D -2.708  G 1.374\n"}
+,{"stream_name":"stdout","time":1387.813213589,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":1388.093509646,"data":"    GAN epoch 1: D 0.754  G 0.156\n"}
+,{"stream_name":"stdout","time":1388.376239871,"data":"    GAN epoch 2: D -1.671  G 0.750\n"}
+,{"stream_name":"stdout","time":1388.67405763,"data":"    GAN epoch 3: D -2.326  G 1.172\n"}
+,{"stream_name":"stdout","time":1388.954362172,"data":"    GAN epoch 4: D -2.649  G 1.389\n"}
+,{"stream_name":"stdout","time":1389.235446917,"data":"    GAN epoch 5: D -2.823  G 1.485\n"}
+,{"stream_name":"stdout","time":1480.425131991,"data":"  Real-only   val 0.9250 | test acc 0.8340 macro-F1 0.8287 AUC 0.9626\n"}
+,{"stream_name":"stdout","time":1562.223819659,"data":"  +Classical  val 0.8930 | test acc 0.7750 macro-F1 0.7855 AUC 0.9450\n"}
+,{"stream_name":"stdout","time":1640.313890962,"data":"  +Quantum    val 0.9190 | test acc 0.8450 macro-F1 0.8423 AUC 0.9677\n"}
+,{"stream_name":"stdout","time":1640.313926911,"data":"  unit done in 4.4 min\n"}
+,{"stream_name":"stdout","time":1640.313932542,"data":"\n"}
+,{"stream_name":"stdout","time":1640.313937231,"data":"=== fraction 0.10 | seed 1 ===\n"}
+,{"stream_name":"stdout","time":1641.960849874,"data":"    VAE epoch 1: loss 3401.5\n"}
+,{"stream_name":"stdout","time":1643.108015527,"data":"    VAE epoch 2: loss 1617.0\n"}
+,{"stream_name":"stdout","time":1644.300304755,"data":"    VAE epoch 3: loss 1390.6\n"}
+,{"stream_name":"stdout","time":1645.467191299,"data":"    VAE epoch 4: loss 1264.9\n"}
+,{"stream_name":"stdout","time":1646.616384381,"data":"    VAE epoch 5: loss 1213.9\n"}
+,{"stream_name":"stdout","time":1647.961385318,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":1648.713431737,"data":"    GAN epoch 1: D 2.936  G 0.069\n"}
+,{"stream_name":"stdout","time":1649.454371903,"data":"    GAN epoch 2: D -0.791  G 0.773\n"}
+,{"stream_name":"stdout","time":1650.198230386,"data":"    GAN epoch 3: D -2.778  G 1.444\n"}
+,{"stream_name":"stdout","time":1650.9375565,"data":"    GAN epoch 4: D -3.684  G 2.017\n"}
+,{"stream_name":"stdout","time":1651.679208948,"data":"    GAN epoch 5: D -4.405  G 2.438\n"}
+,{"stream_name":"stdout","time":1651.679239326,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":1651.976689838,"data":"    GAN epoch 1: D 2.681  G 0.518\n"}
+,{"stream_name":"stdout","time":1652.291269498,"data":"    GAN epoch 2: D -0.929  G 1.340\n"}
+,{"stream_name":"stdout","time":1652.567475905,"data":"    GAN epoch 3: D -2.722  G 1.941\n"}
+,{"stream_name":"stdout","time":1652.845144309,"data":"    GAN epoch 4: D -3.781  G 2.377\n"}
+,{"stream_name":"stdout","time":1653.120437785,"data":"    GAN epoch 5: D -4.406  G 2.722\n"}
+,{"stream_name":"stdout","time":1741.837109684,"data":"  Real-only   val 0.9170 | test acc 0.8540 macro-F1 0.8508 AUC 0.9723\n"}
+,{"stream_name":"stdout","time":1823.189149495,"data":"  +Classical  val 0.9050 | test acc 0.8210 macro-F1 0.8149 AUC 0.9674\n"}
+,{"stream_name":"stdout","time":1900.829267342,"data":"  +Quantum    val 0.9240 | test acc 0.8820 macro-F1 0.8845 AUC 0.9801\n"}
+,{"stream_name":"stdout","time":1900.829310556,"data":"  unit done in 4.3 min\n"}
+,{"stream_name":"stdout","time":1900.829317191,"data":"\n"}
+,{"stream_name":"stdout","time":1900.829322291,"data":"=== fraction 0.10 | seed 2 ===\n"}
+,{"stream_name":"stdout","time":1902.442882227,"data":"    VAE epoch 1: loss 4060.4\n"}
+,{"stream_name":"stdout","time":1903.695969051,"data":"    VAE epoch 2: loss 1895.2\n"}
+,{"stream_name":"stdout","time":1904.925437376,"data":"    VAE epoch 3: loss 1511.6\n"}
+,{"stream_name":"stdout","time":1906.112546707,"data":"    VAE epoch 4: loss 1324.1\n"}
+,{"stream_name":"stdout","time":1907.379496705,"data":"    VAE epoch 5: loss 1233.2\n"}
+,{"stream_name":"stdout","time":1908.733767761,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":1909.477196743,"data":"    GAN epoch 1: D 1.059  G 0.300\n"}
+,{"stream_name":"stdout","time":1910.208703498,"data":"    GAN epoch 2: D -1.457  G 1.058\n"}
+,{"stream_name":"stdout","time":1910.946372353,"data":"    GAN epoch 3: D -2.907  G 1.660\n"}
+,{"stream_name":"stdout","time":1911.678647482,"data":"    GAN epoch 4: D -3.765  G 2.135\n"}
+,{"stream_name":"stdout","time":1912.44651641,"data":"    GAN epoch 5: D -4.233  G 2.459\n"}
+,{"stream_name":"stdout","time":1912.446554839,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":1912.731771031,"data":"    GAN epoch 1: D 0.970  G 0.746\n"}
+,{"stream_name":"stdout","time":1913.012770317,"data":"    GAN epoch 2: D -1.402  G 1.320\n"}
+,{"stream_name":"stdout","time":1913.292188914,"data":"    GAN epoch 3: D -2.907  G 1.774\n"}
+,{"stream_name":"stdout","time":1913.564084448,"data":"    GAN epoch 4: D -3.690  G 2.104\n"}
+,{"stream_name":"stdout","time":1913.839696466,"data":"    GAN epoch 5: D -4.141  G 2.321\n"}
+,{"stream_name":"stdout","time":2006.524694472,"data":"  Real-only   val 0.9290 | test acc 0.8630 macro-F1 0.8609 AUC 0.9708\n"}
+,{"stream_name":"stdout","time":2089.241872519,"data":"  +Classical  val 0.9080 | test acc 0.7970 macro-F1 0.7933 AUC 0.9558\n"}
+,{"stream_name":"stdout","time":2167.619769789,"data":"  +Quantum    val 0.9120 | test acc 0.8280 macro-F1 0.8295 AUC 0.9710\n"}
+,{"stream_name":"stdout","time":2167.619815715,"data":"  unit done in 4.4 min\n"}
+,{"stream_name":"stdout","time":2167.619822724,"data":"\n"}
+,{"stream_name":"stdout","time":2167.619827615,"data":"=== fraction 0.10 | seed 3 ===\n"}
+,{"stream_name":"stdout","time":2169.114707827,"data":"    VAE epoch 1: loss 5502.6\n"}
+,{"stream_name":"stdout","time":2170.479432575,"data":"    VAE epoch 2: loss 2421.4\n"}
+,{"stream_name":"stdout","time":2171.68013108,"data":"    VAE epoch 3: loss 1815.0\n"}
+,{"stream_name":"stdout","time":2172.943704932,"data":"    VAE epoch 4: loss 1510.4\n"}
+,{"stream_name":"stdout","time":2174.160588935,"data":"    VAE epoch 5: loss 1370.5\n"}
+,{"stream_name":"stdout","time":2175.567968237,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":2176.30665341,"data":"    GAN epoch 1: D 1.058  G -0.165\n"}
+,{"stream_name":"stdout","time":2177.047345798,"data":"    GAN epoch 2: D -2.058  G 0.823\n"}
+,{"stream_name":"stdout","time":2177.78934611,"data":"    GAN epoch 3: D -3.351  G 1.683\n"}
+,{"stream_name":"stdout","time":2178.532131878,"data":"    GAN epoch 4: D -4.167  G 2.289\n"}
+,{"stream_name":"stdout","time":2179.271060697,"data":"    GAN epoch 5: D -4.592  G 2.601\n"}
+,{"stream_name":"stdout","time":2179.271103434,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":2179.561060255,"data":"    GAN epoch 1: D 1.293  G -0.072\n"}
+,{"stream_name":"stdout","time":2179.847167831,"data":"    GAN epoch 2: D -1.371  G 0.849\n"}
+,{"stream_name":"stdout","time":2180.129800551,"data":"    GAN epoch 3: D -2.818  G 1.661\n"}
+,{"stream_name":"stdout","time":2180.415758025,"data":"    GAN epoch 4: D -3.646  G 2.182\n"}
+,{"stream_name":"stdout","time":2180.700817577,"data":"    GAN epoch 5: D -4.187  G 2.507\n"}
+,{"stream_name":"stdout","time":2271.104175683,"data":"  Real-only   val 0.9330 | test acc 0.8990 macro-F1 0.9040 AUC 0.9842\n"}
+,{"stream_name":"stdout","time":2353.093861134,"data":"  +Classical  val 0.9160 | test acc 0.8360 macro-F1 0.8381 AUC 0.9715\n"}
+,{"stream_name":"stdout","time":2430.839979388,"data":"  +Quantum    val 0.9080 | test acc 0.8560 macro-F1 0.8522 AUC 0.9768\n"}
+,{"stream_name":"stdout","time":2430.840019467,"data":"  unit done in 4.4 min\n"}
+,{"stream_name":"stdout","time":2430.840025796,"data":"\n"}
+,{"stream_name":"stdout","time":2430.840046722,"data":"=== fraction 0.10 | seed 4 ===\n"}
+,{"stream_name":"stdout","time":2432.332177934,"data":"    VAE epoch 1: loss 5145.3\n"}
+,{"stream_name":"stdout","time":2433.583577549,"data":"    VAE epoch 2: loss 2021.4\n"}
+,{"stream_name":"stdout","time":2434.846940252,"data":"    VAE epoch 3: loss 1660.0\n"}
+,{"stream_name":"stdout","time":2436.042078103,"data":"    VAE epoch 4: loss 1512.2\n"}
+,{"stream_name":"stdout","time":2437.290606643,"data":"    VAE epoch 5: loss 1434.2\n"}
+,{"stream_name":"stdout","time":2438.606406409,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":2439.34174189,"data":"    GAN epoch 1: D -0.493  G 0.511\n"}
+,{"stream_name":"stdout","time":2440.075121221,"data":"    GAN epoch 2: D -1.938  G 1.116\n"}
+,{"stream_name":"stdout","time":2440.813547361,"data":"    GAN epoch 3: D -2.608  G 1.468\n"}
+,{"stream_name":"stdout","time":2441.54966411,"data":"    GAN epoch 4: D -2.841  G 1.623\n"}
+,{"stream_name":"stdout","time":2442.322703306,"data":"    GAN epoch 5: D -2.930  G 1.717\n"}
+,{"stream_name":"stdout","time":2442.322744409,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":2442.610815484,"data":"    GAN epoch 1: D 0.052  G 0.348\n"}
+,{"stream_name":"stdout","time":2442.898833712,"data":"    GAN epoch 2: D -1.582  G 0.864\n"}
+,{"stream_name":"stdout","time":2443.181141661,"data":"    GAN epoch 3: D -2.454  G 1.226\n"}
+,{"stream_name":"stdout","time":2443.465460587,"data":"    GAN epoch 4: D -2.742  G 1.432\n"}
+,{"stream_name":"stdout","time":2443.749905146,"data":"    GAN epoch 5: D -2.895  G 1.561\n"}
+,{"stream_name":"stdout","time":2536.305572808,"data":"  Real-only   val 0.9130 | test acc 0.8390 macro-F1 0.8346 AUC 0.9651\n"}
+,{"stream_name":"stdout","time":2619.334857058,"data":"  +Classical  val 0.9150 | test acc 0.8230 macro-F1 0.8145 AUC 0.9645\n"}
+,{"stream_name":"stdout","time":2697.38744644,"data":"  +Quantum    val 0.9010 | test acc 0.8370 macro-F1 0.8326 AUC 0.9619\n"}
+,{"stream_name":"stdout","time":2697.387487016,"data":"  unit done in 4.4 min\n"}
+,{"stream_name":"stdout","time":2697.387494322,"data":"\n"}
+,{"stream_name":"stdout","time":2697.387498909,"data":"=== fraction 0.25 | seed 0 ===\n"}
+,{"stream_name":"stdout","time":2700.456023339,"data":"    VAE epoch 1: loss 36629.3\n"}
+,{"stream_name":"stdout","time":2703.08658812,"data":"    VAE epoch 2: loss 1824.0\n"}
+,{"stream_name":"stdout","time":2705.693661619,"data":"    VAE epoch 3: loss 1453.5\n"}
+,{"stream_name":"stdout","time":2708.294698315,"data":"    VAE epoch 4: loss 1267.0\n"}
+,{"stream_name":"stdout","time":2710.884695585,"data":"    VAE epoch 5: loss 1217.0\n"}
+,{"stream_name":"stdout","time":2713.75146332,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":2715.485651682,"data":"    GAN epoch 1: D -0.904  G 0.466\n"}
+,{"stream_name":"stdout","time":2717.208316754,"data":"    GAN epoch 2: D -4.075  G 2.015\n"}
+,{"stream_name":"stdout","time":2718.938793908,"data":"    GAN epoch 3: D -5.245  G 2.837\n"}
+,{"stream_name":"stdout","time":2720.668439887,"data":"    GAN epoch 4: D -5.958  G 3.235\n"}
+,{"stream_name":"stdout","time":2722.459145035,"data":"    GAN epoch 5: D -6.440  G 3.508\n"}
+,{"stream_name":"stdout","time":2722.459197447,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":2723.11294891,"data":"    GAN epoch 1: D -0.593  G 0.767\n"}
+,{"stream_name":"stdout","time":2723.764424232,"data":"    GAN epoch 2: D -3.937  G 2.149\n"}
+,{"stream_name":"stdout","time":2724.414903849,"data":"    GAN epoch 3: D -5.073  G 2.864\n"}
+,{"stream_name":"stdout","time":2725.073317189,"data":"    GAN epoch 4: D -5.726  G 3.264\n"}
+,{"stream_name":"stdout","time":2725.751153416,"data":"    GAN epoch 5: D -6.245  G 3.555\n"}
+,{"stream_name":"stdout","time":2810.070393249,"data":"  Real-only   val 0.9380 | test acc 0.9070 macro-F1 0.9054 AUC 0.9893\n"}
+,{"stream_name":"stdout","time":2891.921782617,"data":"  +Classical  val 0.9390 | test acc 0.9220 macro-F1 0.9220 AUC 0.9909\n"}
+,{"stream_name":"stdout","time":2969.637533213,"data":"  +Quantum    val 0.9460 | test acc 0.9000 macro-F1 0.9006 AUC 0.9868\n"}
+,{"stream_name":"stdout","time":2969.637568575,"data":"  unit done in 4.5 min\n"}
+,{"stream_name":"stdout","time":2969.637573706,"data":"\n"}
+,{"stream_name":"stdout","time":2969.637577938,"data":"=== fraction 0.25 | seed 1 ===\n"}
+,{"stream_name":"stdout","time":2972.796159731,"data":"    VAE epoch 1: loss 2287.1\n"}
+,{"stream_name":"stdout","time":2975.497302641,"data":"    VAE epoch 2: loss 1268.6\n"}
+,{"stream_name":"stdout","time":2978.29779511,"data":"    VAE epoch 3: loss 1165.5\n"}
+,{"stream_name":"stdout","time":2980.896122847,"data":"    VAE epoch 4: loss 1038.7\n"}
+,{"stream_name":"stdout","time":2983.527813617,"data":"    VAE epoch 5: loss 948.5\n"}
+,{"stream_name":"stdout","time":2986.500670621,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":2988.262413935,"data":"    GAN epoch 1: D 1.600  G 0.597\n"}
+,{"stream_name":"stdout","time":2990.022109152,"data":"    GAN epoch 2: D -2.852  G 2.014\n"}
+,{"stream_name":"stdout","time":2991.778096704,"data":"    GAN epoch 3: D -4.519  G 2.744\n"}
+,{"stream_name":"stdout","time":2993.580295654,"data":"    GAN epoch 4: D -5.664  G 3.212\n"}
+,{"stream_name":"stdout","time":2995.351088407,"data":"    GAN epoch 5: D -6.558  G 3.622\n"}
+,{"stream_name":"stdout","time":2995.351126611,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":2996.008000682,"data":"    GAN epoch 1: D 1.229  G 1.151\n"}
+,{"stream_name":"stdout","time":2996.665120742,"data":"    GAN epoch 2: D -3.088  G 2.431\n"}
+,{"stream_name":"stdout","time":2997.327061063,"data":"    GAN epoch 3: D -4.617  G 3.034\n"}
+,{"stream_name":"stdout","time":2997.983739936,"data":"    GAN epoch 4: D -5.730  G 3.512\n"}
+,{"stream_name":"stdout","time":2998.647872599,"data":"    GAN epoch 5: D -6.673  G 3.950\n"}
+,{"stream_name":"stdout","time":3086.70059797,"data":"  Real-only   val 0.9510 | test acc 0.9370 macro-F1 0.9398 AUC 0.9938\n"}
+,{"stream_name":"stdout","time":3169.553325778,"data":"  +Classical  val 0.9420 | test acc 0.9320 macro-F1 0.9333 AUC 0.9912\n"}
+,{"stream_name":"stdout","time":3247.876287001,"data":"  +Quantum    val 0.9520 | test acc 0.9280 macro-F1 0.9347 AUC 0.9908\n"}
+,{"stream_name":"stdout","time":3247.876345443,"data":"  unit done in 4.6 min\n"}
+,{"stream_name":"stdout","time":3247.876352759,"data":"\n"}
+,{"stream_name":"stdout","time":3247.876358322,"data":"=== fraction 0.25 | seed 2 ===\n"}
+,{"stream_name":"stdout","time":3251.023699693,"data":"    VAE epoch 1: loss 2731.1\n"}
+,{"stream_name":"stdout","time":3253.758863996,"data":"    VAE epoch 2: loss 1351.6\n"}
+,{"stream_name":"stdout","time":3256.403190854,"data":"    VAE epoch 3: loss 1178.5\n"}
+,{"stream_name":"stdout","time":3259.071796971,"data":"    VAE epoch 4: loss 1087.7\n"}
+,{"stream_name":"stdout","time":3261.75226663,"data":"    VAE epoch 5: loss 982.4\n"}
+,{"stream_name":"stdout","time":3264.673906042,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":3266.440446955,"data":"    GAN epoch 1: D 0.498  G 0.971\n"}
+,{"stream_name":"stdout","time":3268.194888951,"data":"    GAN epoch 2: D -3.287  G 2.388\n"}
+,{"stream_name":"stdout","time":3269.97535753,"data":"    GAN epoch 3: D -4.649  G 3.021\n"}
+,{"stream_name":"stdout","time":3271.747003842,"data":"    GAN epoch 4: D -5.769  G 3.437\n"}
+,{"stream_name":"stdout","time":3273.541949622,"data":"    GAN epoch 5: D -6.596  G 3.816\n"}
+,{"stream_name":"stdout","time":3273.541991672,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":3274.212352356,"data":"    GAN epoch 1: D 0.624  G 1.311\n"}
+,{"stream_name":"stdout","time":3274.923084224,"data":"    GAN epoch 2: D -3.172  G 2.402\n"}
+,{"stream_name":"stdout","time":3275.597258126,"data":"    GAN epoch 3: D -4.610  G 2.972\n"}
+,{"stream_name":"stdout","time":3276.258317033,"data":"    GAN epoch 4: D -5.625  G 3.419\n"}
+,{"stream_name":"stdout","time":3276.924993444,"data":"    GAN epoch 5: D -6.335  G 3.774\n"}
+,{"stream_name":"stdout","time":3361.058930825,"data":"  Real-only   val 0.9530 | test acc 0.9020 macro-F1 0.8934 AUC 0.9895\n"}
+,{"stream_name":"stdout","time":3442.334982108,"data":"  +Classical  val 0.9420 | test acc 0.8640 macro-F1 0.8565 AUC 0.9790\n"}
+,{"stream_name":"stdout","time":3519.210443392,"data":"  +Quantum    val 0.9480 | test acc 0.9120 macro-F1 0.9100 AUC 0.9909\n"}
+,{"stream_name":"stdout","time":3519.210491884,"data":"  unit done in 4.5 min\n"}
+,{"stream_name":"stdout","time":3519.210497632,"data":"\n"}
+,{"stream_name":"stdout","time":3519.210507722,"data":"=== fraction 0.25 | seed 3 ===\n"}
+,{"stream_name":"stdout","time":3522.212784007,"data":"    VAE epoch 1: loss 3484.9\n"}
+,{"stream_name":"stdout","time":3524.752580957,"data":"    VAE epoch 2: loss 1515.1\n"}
+,{"stream_name":"stdout","time":3527.393131275,"data":"    VAE epoch 3: loss 1271.2\n"}
+,{"stream_name":"stdout","time":3529.96919367,"data":"    VAE epoch 4: loss 1185.8\n"}
+,{"stream_name":"stdout","time":3532.600074886,"data":"    VAE epoch 5: loss 1059.6\n"}
+,{"stream_name":"stdout","time":3535.381667441,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":3537.145592376,"data":"    GAN epoch 1: D -0.393  G 0.561\n"}
+,{"stream_name":"stdout","time":3538.919934019,"data":"    GAN epoch 2: D -3.755  G 2.258\n"}
+,{"stream_name":"stdout","time":3540.677801932,"data":"    GAN epoch 3: D -4.733  G 2.817\n"}
+,{"stream_name":"stdout","time":3542.473080799,"data":"    GAN epoch 4: D -5.338  G 3.151\n"}
+,{"stream_name":"stdout","time":3544.267616413,"data":"    GAN epoch 5: D -5.781  G 3.439\n"}
+,{"stream_name":"stdout","time":3544.267656754,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":3544.967973397,"data":"    GAN epoch 1: D -0.259  G 0.635\n"}
+,{"stream_name":"stdout","time":3545.632387683,"data":"    GAN epoch 2: D -3.296  G 2.184\n"}
+,{"stream_name":"stdout","time":3546.301097869,"data":"    GAN epoch 3: D -4.317  G 2.766\n"}
+,{"stream_name":"stdout","time":3546.971296351,"data":"    GAN epoch 4: D -4.820  G 3.089\n"}
+,{"stream_name":"stdout","time":3547.663768463,"data":"    GAN epoch 5: D -5.252  G 3.371\n"}
+,{"stream_name":"stdout","time":3634.452566575,"data":"  Real-only   val 0.9520 | test acc 0.9360 macro-F1 0.9389 AUC 0.9929\n"}
+,{"stream_name":"stdout","time":3717.77894473,"data":"  +Classical  val 0.9390 | test acc 0.9120 macro-F1 0.9114 AUC 0.9910\n"}
+,{"stream_name":"stdout","time":3796.94029963,"data":"  +Quantum    val 0.9490 | test acc 0.9110 macro-F1 0.9138 AUC 0.9890\n"}
+,{"stream_name":"stdout","time":3796.940341623,"data":"  unit done in 4.6 min\n"}
+,{"stream_name":"stdout","time":3796.940355703,"data":"\n"}
+,{"stream_name":"stdout","time":3796.940359755,"data":"=== fraction 0.25 | seed 4 ===\n"}
+,{"stream_name":"stdout","time":3800.072090505,"data":"    VAE epoch 1: loss 2811.8\n"}
+,{"stream_name":"stdout","time":3802.913413718,"data":"    VAE epoch 2: loss 1515.1\n"}
+,{"stream_name":"stdout","time":3805.760075881,"data":"    VAE epoch 3: loss 1301.1\n"}
+,{"stream_name":"stdout","time":3808.542043546,"data":"    VAE epoch 4: loss 1187.1\n"}
+,{"stream_name":"stdout","time":3811.187483322,"data":"    VAE epoch 5: loss 1154.7\n"}
+,{"stream_name":"stdout","time":3814.272067899,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":3816.049052859,"data":"    GAN epoch 1: D -0.793  G 1.142\n"}
+,{"stream_name":"stdout","time":3817.812302678,"data":"    GAN epoch 2: D -4.081  G 2.537\n"}
+,{"stream_name":"stdout","time":3819.573512553,"data":"    GAN epoch 3: D -5.081  G 3.104\n"}
+,{"stream_name":"stdout","time":3821.337822992,"data":"    GAN epoch 4: D -5.783  G 3.450\n"}
+,{"stream_name":"stdout","time":3823.156207609,"data":"    GAN epoch 5: D -6.394  G 3.820\n"}
+,{"stream_name":"stdout","time":3823.156247311,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":3823.849806808,"data":"    GAN epoch 1: D 0.161  G 0.999\n"}
+,{"stream_name":"stdout","time":3824.543005402,"data":"    GAN epoch 2: D -3.869  G 2.492\n"}
+,{"stream_name":"stdout","time":3825.220174627,"data":"    GAN epoch 3: D -4.989  G 3.192\n"}
+,{"stream_name":"stdout","time":3825.883268907,"data":"    GAN epoch 4: D -5.674  G 3.589\n"}
+,{"stream_name":"stdout","time":3826.540594387,"data":"    GAN epoch 5: D -6.244  G 3.943\n"}
+,{"stream_name":"stdout","time":3914.009148463,"data":"  Real-only   val 0.9350 | test acc 0.9230 macro-F1 0.9236 AUC 0.9904\n"}
+,{"stream_name":"stdout","time":3995.890578101,"data":"  +Classical  val 0.9330 | test acc 0.8770 macro-F1 0.8705 AUC 0.9823\n"}
+,{"stream_name":"stdout","time":4073.239514471,"data":"  +Quantum    val 0.9440 | test acc 0.9080 macro-F1 0.9068 AUC 0.9887\n"}
+,{"stream_name":"stdout","time":4073.239551144,"data":"  unit done in 4.6 min\n"}
+,{"stream_name":"stdout","time":4073.239558147,"data":"\n"}
+,{"stream_name":"stdout","time":4073.239563991,"data":"=== fraction 1.00 | seed 0 ===\n"}
+,{"stream_name":"stdout","time":4084.858573841,"data":"    VAE epoch 1: loss 35550.7\n"}
+,{"stream_name":"stdout","time":4094.928832026,"data":"    VAE epoch 2: loss 1190.6\n"}
+,{"stream_name":"stdout","time":4104.954817974,"data":"    VAE epoch 3: loss 977.8\n"}
+,{"stream_name":"stdout","time":4114.855004074,"data":"    VAE epoch 4: loss 842.6\n"}
+,{"stream_name":"stdout","time":4125.00228362,"data":"    VAE epoch 5: loss 785.4\n"}
+,{"stream_name":"stdout","time":4134.770379165,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":4141.561555312,"data":"    GAN epoch 1: D -2.941  G 1.752\n"}
+,{"stream_name":"stdout","time":4148.440438091,"data":"    GAN epoch 2: D -5.473  G 3.244\n"}
+,{"stream_name":"stdout","time":4155.212923093,"data":"    GAN epoch 3: D -5.747  G 3.862\n"}
+,{"stream_name":"stdout","time":4161.941403913,"data":"    GAN epoch 4: D -5.579  G 4.405\n"}
+,{"stream_name":"stdout","time":4168.797500866,"data":"    GAN epoch 5: D -5.280  G 4.790\n"}
+,{"stream_name":"stdout","time":4168.797541656,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":4171.397908025,"data":"    GAN epoch 1: D -2.830  G 1.890\n"}
+,{"stream_name":"stdout","time":4174.063153158,"data":"    GAN epoch 2: D -5.274  G 3.146\n"}
+,{"stream_name":"stdout","time":4176.637827294,"data":"    GAN epoch 3: D -5.593  G 3.784\n"}
+,{"stream_name":"stdout","time":4179.20048725,"data":"    GAN epoch 4: D -5.471  G 4.388\n"}
+,{"stream_name":"stdout","time":4181.742923875,"data":"    GAN epoch 5: D -5.205  G 4.802\n"}
+,{"stream_name":"stdout","time":4290.941782112,"data":"  Real-only   val 0.9770 | test acc 0.9710 macro-F1 0.9718 AUC 0.9980\n"}
+,{"stream_name":"stdout","time":4420.158266038,"data":"  +Classical  val 0.9760 | test acc 0.9580 macro-F1 0.9575 AUC 0.9984\n"}
+,{"stream_name":"stdout","time":4544.729705669,"data":"  +Quantum    val 0.9810 | test acc 0.9770 macro-F1 0.9776 AUC 0.9985\n"}
+,{"stream_name":"stdout","time":4544.729758183,"data":"  unit done in 7.9 min\n"}
+,{"stream_name":"stdout","time":4544.729764301,"data":"\n"}
+,{"stream_name":"stdout","time":4544.729769607,"data":"=== fraction 1.00 | seed 1 ===\n"}
+,{"stream_name":"stdout","time":4555.581462569,"data":"    VAE epoch 1: loss 1459.3\n"}
+,{"stream_name":"stdout","time":4565.684153639,"data":"    VAE epoch 2: loss 883.0\n"}
+,{"stream_name":"stdout","time":4575.960521012,"data":"    VAE epoch 3: loss 764.3\n"}
+,{"stream_name":"stdout","time":4586.045944704,"data":"    VAE epoch 4: loss 689.1\n"}
+,{"stream_name":"stdout","time":4596.231126174,"data":"    VAE epoch 5: loss 625.9\n"}
+,{"stream_name":"stdout","time":4606.062680647,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":4612.862213437,"data":"    GAN epoch 1: D -2.082  G 2.081\n"}
+,{"stream_name":"stdout","time":4619.613162764,"data":"    GAN epoch 2: D -7.160  G 4.089\n"}
+,{"stream_name":"stdout","time":4626.399756289,"data":"    GAN epoch 3: D -10.267  G 5.530\n"}
+,{"stream_name":"stdout","time":4633.238682208,"data":"    GAN epoch 4: D -12.737  G 6.777\n"}
+,{"stream_name":"stdout","time":4640.001531647,"data":"    GAN epoch 5: D -14.547  G 7.839\n"}
+,{"stream_name":"stdout","time":4640.001561209,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":4642.599168162,"data":"    GAN epoch 1: D -2.323  G 2.537\n"}
+,{"stream_name":"stdout","time":4645.183542996,"data":"    GAN epoch 2: D -7.383  G 4.571\n"}
+,{"stream_name":"stdout","time":4647.721159586,"data":"    GAN epoch 3: D -10.571  G 6.098\n"}
+,{"stream_name":"stdout","time":4650.264142852,"data":"    GAN epoch 4: D -12.993  G 7.456\n"}
+,{"stream_name":"stdout","time":4652.801499654,"data":"    GAN epoch 5: D -14.504  G 8.476\n"}
+,{"stream_name":"stdout","time":4761.474479401,"data":"  Real-only   val 0.9770 | test acc 0.9720 macro-F1 0.9733 AUC 0.9987\n"}
+,{"stream_name":"stdout","time":4889.706344226,"data":"  +Classical  val 0.9760 | test acc 0.9690 macro-F1 0.9707 AUC 0.9985\n"}
+,{"stream_name":"stdout","time":5013.946068626,"data":"  +Quantum    val 0.9780 | test acc 0.9660 macro-F1 0.9691 AUC 0.9983\n"}
+,{"stream_name":"stdout","time":5013.946104234,"data":"  unit done in 7.8 min\n"}
+,{"stream_name":"stdout","time":5013.946111428,"data":"\n"}
+,{"stream_name":"stdout","time":5013.946116426,"data":"=== fraction 1.00 | seed 2 ===\n"}
+,{"stream_name":"stdout","time":5024.844627786,"data":"    VAE epoch 1: loss 1512.1\n"}
+,{"stream_name":"stdout","time":5035.350268107,"data":"    VAE epoch 2: loss 879.2\n"}
+,{"stream_name":"stdout","time":5045.331322057,"data":"    VAE epoch 3: loss 770.9\n"}
+,{"stream_name":"stdout","time":5055.444897116,"data":"    VAE epoch 4: loss 686.6\n"}
+,{"stream_name":"stdout","time":5065.62092233,"data":"    VAE epoch 5: loss 615.3\n"}
+,{"stream_name":"stdout","time":5075.010307766,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":5081.764103057,"data":"    GAN epoch 1: D -2.733  G 2.391\n"}
+,{"stream_name":"stdout","time":5088.505335846,"data":"    GAN epoch 2: D -7.565  G 4.416\n"}
+,{"stream_name":"stdout","time":5095.25718612,"data":"    GAN epoch 3: D -10.230  G 5.761\n"}
+,{"stream_name":"stdout","time":5102.086211859,"data":"    GAN epoch 4: D -11.891  G 6.851\n"}
+,{"stream_name":"stdout","time":5108.979005018,"data":"    GAN epoch 5: D -12.753  G 8.036\n"}
+,{"stream_name":"stdout","time":5108.979074519,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":5111.528630862,"data":"    GAN epoch 1: D -2.542  G 2.503\n"}
+,{"stream_name":"stdout","time":5114.125974967,"data":"    GAN epoch 2: D -7.445  G 4.234\n"}
+,{"stream_name":"stdout","time":5116.655563003,"data":"    GAN epoch 3: D -9.994  G 5.480\n"}
+,{"stream_name":"stdout","time":5119.187279063,"data":"    GAN epoch 4: D -11.521  G 6.463\n"}
+,{"stream_name":"stdout","time":5121.703473459,"data":"    GAN epoch 5: D -12.178  G 7.517\n"}
+,{"stream_name":"stdout","time":5231.265137944,"data":"  Real-only   val 0.9800 | test acc 0.9640 macro-F1 0.9637 AUC 0.9982\n"}
+,{"stream_name":"stdout","time":5360.930456262,"data":"  +Classical  val 0.9780 | test acc 0.9710 macro-F1 0.9710 AUC 0.9987\n"}
+,{"stream_name":"stdout","time":5487.658254162,"data":"  +Quantum    val 0.9780 | test acc 0.9800 macro-F1 0.9803 AUC 0.9982\n"}
+,{"stream_name":"stdout","time":5487.658295532,"data":"  unit done in 7.9 min\n"}
+,{"stream_name":"stdout","time":5487.658302177,"data":"\n"}
+,{"stream_name":"stdout","time":5487.658307482,"data":"=== fraction 1.00 | seed 3 ===\n"}
+,{"stream_name":"stdout","time":5499.226094357,"data":"    VAE epoch 1: loss 1908.7\n"}
+,{"stream_name":"stdout","time":5510.83450567,"data":"    VAE epoch 2: loss 1008.8\n"}
+,{"stream_name":"stdout","time":5522.169085073,"data":"    VAE epoch 3: loss 830.3\n"}
+,{"stream_name":"stdout","time":5533.73920193,"data":"    VAE epoch 4: loss 759.2\n"}
+,{"stream_name":"stdout","time":5545.119598205,"data":"    VAE epoch 5: loss 701.6\n"}
+,{"stream_name":"stdout","time":5557.391190139,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":5564.259991765,"data":"    GAN epoch 1: D -2.875  G 2.363\n"}
+,{"stream_name":"stdout","time":5571.025120807,"data":"    GAN epoch 2: D -7.626  G 4.351\n"}
+,{"stream_name":"stdout","time":5577.829296204,"data":"    GAN epoch 3: D -10.158  G 5.600\n"}
+,{"stream_name":"stdout","time":5584.745283772,"data":"    GAN epoch 4: D -11.532  G 6.519\n"}
+,{"stream_name":"stdout","time":5591.634532291,"data":"    GAN epoch 5: D -12.136  G 7.616\n"}
+,{"stream_name":"stdout","time":5591.634580802,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":5594.235939078,"data":"    GAN epoch 1: D -2.720  G 2.277\n"}
+,{"stream_name":"stdout","time":5596.810330994,"data":"    GAN epoch 2: D -7.426  G 4.304\n"}
+,{"stream_name":"stdout","time":5599.386384413,"data":"    GAN epoch 3: D -9.846  G 5.537\n"}
+,{"stream_name":"stdout","time":5601.984612459,"data":"    GAN epoch 4: D -11.235  G 6.409\n"}
+,{"stream_name":"stdout","time":5604.553150597,"data":"    GAN epoch 5: D -11.758  G 7.301\n"}
+,{"stream_name":"stdout","time":5722.062612914,"data":"  Real-only   val 0.9780 | test acc 0.9690 macro-F1 0.9709 AUC 0.9981\n"}
+,{"stream_name":"stdout","time":5851.569104896,"data":"  +Classical  val 0.9790 | test acc 0.9720 macro-F1 0.9723 AUC 0.9986\n"}
+,{"stream_name":"stdout","time":5975.595098275,"data":"  +Quantum    val 0.9850 | test acc 0.9750 macro-F1 0.9760 AUC 0.9994\n"}
+,{"stream_name":"stdout","time":5975.595144481,"data":"  unit done in 8.1 min\n"}
+,{"stream_name":"stdout","time":5975.595151552,"data":"\n"}
+,{"stream_name":"stdout","time":5975.595173735,"data":"=== fraction 1.00 | seed 4 ===\n"}
+,{"stream_name":"stdout","time":5985.478679663,"data":"    VAE epoch 1: loss 1864.7\n"}
+,{"stream_name":"stdout","time":5995.347874733,"data":"    VAE epoch 2: loss 1213.6\n"}
+,{"stream_name":"stdout","time":6005.341855275,"data":"    VAE epoch 3: loss 1092.8\n"}
+,{"stream_name":"stdout","time":6015.256417273,"data":"    VAE epoch 4: loss 907.6\n"}
+,{"stream_name":"stdout","time":6024.863373519,"data":"    VAE epoch 5: loss 824.0\n"}
+,{"stream_name":"stdout","time":6034.336525309,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":6041.217097013,"data":"    GAN epoch 1: D -3.534  G 2.336\n"}
+,{"stream_name":"stdout","time":6048.070615641,"data":"    GAN epoch 2: D -5.967  G 3.721\n"}
+,{"stream_name":"stdout","time":6054.823998914,"data":"    GAN epoch 3: D -6.615  G 4.674\n"}
+,{"stream_name":"stdout","time":6061.619136693,"data":"    GAN epoch 4: D -6.649  G 5.518\n"}
+,{"stream_name":"stdout","time":6068.47296605,"data":"    GAN epoch 5: D -6.446  G 6.510\n"}
+,{"stream_name":"stdout","time":6068.473011674,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":6071.063696287,"data":"    GAN epoch 1: D -2.948  G 2.197\n"}
+,{"stream_name":"stdout","time":6073.64923381,"data":"    GAN epoch 2: D -5.585  G 3.871\n"}
+,{"stream_name":"stdout","time":6076.196378337,"data":"    GAN epoch 3: D -5.979  G 4.889\n"}
+,{"stream_name":"stdout","time":6078.793279487,"data":"    GAN epoch 4: D -5.863  G 5.835\n"}
+,{"stream_name":"stdout","time":6081.302786583,"data":"    GAN epoch 5: D -5.527  G 6.628\n"}
+,{"stream_name":"stdout","time":6189.029642004,"data":"  Real-only   val 0.9760 | test acc 0.9540 macro-F1 0.9509 AUC 0.9975\n"}
+,{"stream_name":"stdout","time":6317.888662914,"data":"  +Classical  val 0.9780 | test acc 0.9750 macro-F1 0.9747 AUC 0.9988\n"}
+,{"stream_name":"stdout","time":6442.621205336,"data":"  +Quantum    val 0.9790 | test acc 0.9730 macro-F1 0.9730 AUC 0.9987\n"}
+,{"stream_name":"stdout","time":6442.621256472,"data":"  unit done in 7.8 min\n"}
+,{"stream_name":"stdout","time":6442.7862057,"data":"                    test_acc         test_macro_f1         test_macro_auc         test_ece        \n"}
+,{"stream_name":"stdout","time":6442.7862362,"data":"                        mean     std          mean     std           mean     std     mean     std\n"}
+,{"stream_name":"stdout","time":6442.786244203,"data":"fraction condition                                                                                \n"}
+,{"stream_name":"stdout","time":6442.786250446,"data":"0.05     +Classical   0.8108  0.0285        0.8109  0.0335         0.9515  0.0099   0.1005  0.0283\n"}
+,{"stream_name":"stdout","time":6442.786257121,"data":"         +Quantum     0.8070  0.0301        0.8086  0.0341         0.9562  0.0088   0.1252  0.0272\n"}
+,{"stream_name":"stdout","time":6442.786263913,"data":"         Real-only    0.8250  0.0245        0.8220  0.0265         0.9622  0.0106   0.1046  0.0162\n"}
+,{"stream_name":"stdout","time":6442.786269742,"data":"0.10     +Classical   0.8104  0.0243        0.8093  0.0207         0.9608  0.0106   0.1130  0.0222\n"}
+,{"stream_name":"stdout","time":6442.786275695,"data":"         +Quantum     0.8496  0.0208        0.8482  0.0221         0.9715  0.0072   0.0970  0.0208\n"}
+,{"stream_name":"stdout","time":6442.786282424,"data":"         Real-only    0.8578  0.0258        0.8558  0.0298         0.9710  0.0084   0.0935  0.0256\n"}
+,{"stream_name":"stdout","time":6442.786288848,"data":"0.25     +Classical   0.9014  0.0294        0.8987  0.0334         0.9869  0.0058   0.0511  0.0268\n"}
+,{"stream_name":"stdout","time":6442.78629467,"data":"         +Quantum     0.9118  0.0102        0.9132  0.0130         0.9892  0.0017   0.0396  0.0070\n"}
+,{"stream_name":"stdout","time":6442.786311819,"data":"         Real-only    0.9210  0.0161        0.9202  0.0205         0.9912  0.0020   0.0415  0.0135\n"}
+,{"stream_name":"stdout","time":6442.786316565,"data":"1.00     +Classical   0.9690  0.0065        0.9692  0.0068         0.9986  0.0002   0.0125  0.0048\n"}
+,{"stream_name":"stdout","time":6442.786321066,"data":"         +Quantum     0.9742  0.0053        0.9752  0.0043         0.9986  0.0005   0.0147  0.0061\n"}
+,{"stream_name":"stdout","time":6442.786325689,"data":"         Real-only    0.9660  0.0074        0.9661  0.0093         0.9981  0.0004   0.0154  0.0040\n"}
+,{"stream_name":"stdout","time":6442.786330291,"data":"    fraction               comparison  n_seeds  mean_diff  ci95_low  ci95_high  paired_t_p  wilcoxon_p  holm_p\n"}
+,{"stream_name":"stdout","time":6442.786334954,"data":"7       0.05  +Classical vs Real-only        5    -0.0142   -0.0523     0.0239      0.3595      0.4375  1.0000\n"}
+,{"stream_name":"stdout","time":6442.786346604,"data":"11      0.05   +Quantum vs +Classical        5    -0.0038   -0.0431     0.0355      0.8014      1.0000  1.0000\n"}
+,{"stream_name":"stdout","time":6442.786351158,"data":"1       0.05    +Quantum vs Real-only        5    -0.0180   -0.0287    -0.0073      0.0096      0.0625  0.1052\n"}
+,{"stream_name":"stdout","time":6442.786354339,"data":"0       0.10  +Classical vs Real-only        5    -0.0474   -0.0746    -0.0202      0.0084      0.0625  0.1007\n"}
+,{"stream_name":"stdout","time":6442.786359188,"data":"2       0.10   +Quantum vs +Classical        5     0.0392    0.0082     0.0702      0.0247      0.0625  0.2468\n"}
+,{"stream_name":"stdout","time":6442.786362438,"data":"9       0.10    +Quantum vs Real-only        5    -0.0082   -0.0457     0.0293      0.5765      0.6250  1.0000\n"}
+,{"stream_name":"stdout","time":6442.786365633,"data":"4       0.25  +Classical vs Real-only        5    -0.0196   -0.0504     0.0112      0.1523      0.1875  1.0000\n"}
+,{"stream_name":"stdout","time":6442.786368771,"data":"8       0.25   +Quantum vs +Classical        5     0.0104   -0.0249     0.0457      0.4588      0.8125  1.0000\n"}
+,{"stream_name":"stdout","time":6442.786371989,"data":"5       0.25    +Quantum vs Real-only        5    -0.0092   -0.0251     0.0067      0.1837      0.3125  1.0000\n"}
+,{"stream_name":"stdout","time":6442.78637511,"data":"10      1.00  +Classical vs Real-only        5     0.0030   -0.0126     0.0186      0.6218      0.6875  1.0000\n"}
+,{"stream_name":"stdout","time":6442.786378268,"data":"6       1.00   +Quantum vs +Classical        5     0.0052   -0.0061     0.0165      0.2689      0.3750  1.0000\n"}
+,{"stream_name":"stdout","time":6442.786381445,"data":"3       1.00    +Quantum vs Real-only        5     0.0082   -0.0040     0.0204      0.1364      0.2500  1.0000\n"}
+,{"stream_name":"stdout","time":6442.786384707,"data":"                    pixel_std         global_ssim         latent_nn_dist         class_fidelity        \n"}
+,{"stream_name":"stdout","time":6442.786387823,"data":"                         mean     std        mean     std           mean     std           mean     std\n"}
+,{"stream_name":"stdout","time":6442.786390982,"data":"fraction generator                                                                                     \n"}
+,{"stream_name":"stdout","time":6442.786394101,"data":"0.05     +Classical    0.0424  0.0164      0.9040  0.0496         2.9784  0.9339         0.2485  0.0034\n"}
+,{"stream_name":"stdout","time":6442.786397327,"data":"         +Quantum      0.0373  0.0191      0.9223  0.0353         3.1125  0.9865         0.2195  0.0682\n"}
+,{"stream_name":"stdout","time":6442.786400458,"data":"0.10     +Classical    0.0307  0.0082      0.9270  0.0660         1.6306  0.5864         0.2523  0.0234\n"}
+,{"stream_name":"stdout","time":6442.786407555,"data":"         +Quantum      0.0283  0.0128      0.9295  0.0602         1.6307  0.7443         0.2575  0.0275\n"}
+,{"stream_name":"stdout","time":6442.786411219,"data":"0.25     +Classical    0.0234  0.0087      0.9426  0.0409         2.0932  0.8578         0.2500  0.0000\n"}
+,{"stream_name":"stdout","time":6442.786437782,"data":"         +Quantum      0.0206  0.0111      0.9327  0.0379         2.1308  0.8834         0.2302  0.0394\n"}
+,{"stream_name":"stdout","time":6442.786443065,"data":"1.00     +Classical    0.0667  0.0068      0.9440  0.0110         4.9110  2.0065         0.2590  0.0184\n"}
+,{"stream_name":"stdout","time":6442.78644775,"data":"         +Quantum      0.0564  0.0045      0.9526  0.0111         4.8800  1.7788         0.2270  0.0514\n"}
+,{"stream_name":"stdout","time":6447.829218283,"data":"done; download the folder /kaggle/working/results\n"}
+,{"stream_name":"stderr","time":6455.22977676,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6455.22981284,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6455.380531202,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6455.380562175,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6456.19395206,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6456.33633456,"data":"[NbConvertApp] Writing 1718824 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6458.863352718,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6459.543319785,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":6459.543370382,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6459.544130982,"data":"[NbConvertApp] Writing 467251 bytes to __results__.html\n"}
+]

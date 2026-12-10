@@ -1,0 +1,16 @@
+{
+  "upload_type": "software",
+  "title": "Code for: Does a variational quantum latent generator help brain tumour MRI classification? A parameter-matched two-stage replication with circuit-level diagnostics",
+  "description": "Kaggle notebooks, complete run outputs and analysis scripts for the article \"Does a variational quantum latent generator help brain tumour MRI classification? A parameter-matched two-stage replication with circuit-level diagnostics\" (manuscript submitted to Quantum Machine Intelligence). Two runs (a faithful replication and a pre-specified stronger-autoencoder run) compare a 4-qubit variational quantum latent generator with a parameter-matched classical generator for GAN augmentation of four-class brain tumour MRI classification on BRISC 2025 (5 seeds x 4 labelled-data fractions, official test split). Large tensor files (trained classifier weights and synthetic-image tensors) are not included; the notebooks regenerate them.",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["Quantum machine learning", "Quantum generative adversarial network", "Variational quantum circuit", "Expressibility", "Brain tumour MRI", "Data augmentation", "Reproducibility", "BRISC 2025"],
+  "language": "eng"
+}

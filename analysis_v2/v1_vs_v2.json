@@ -1,0 +1,16 @@
+{
+ "realonly_rerun": {
+  "identical": 1,
+  "mean_abs_diff_pts": 0.8899999999999997,
+  "max_abs_diff_pts": 2.6000000000000023,
+  "sd_diff_pts": 1.166912254853086,
+  "mean_diff_pts": -0.28000000000000025
+ },
+ "realonly_pred_agreement_mean": 0.9503,
+ "test_class_shares": [
+  0.254,
+  0.306,
+  0.14,
+  0.3
+ ]
+}

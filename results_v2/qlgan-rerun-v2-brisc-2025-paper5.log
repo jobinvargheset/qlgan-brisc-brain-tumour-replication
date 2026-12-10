@@ -1,0 +1,615 @@
+[{"stream_name":"stderr","time":8.622327849,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.622416641000001,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.622421664,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.622424785,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.253826724,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.253872886,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.253879055,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.253882929,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":21.318926145,"data":"device cuda \n"}
+,{"stream_name":"stdout","time":23.985268591,"data":"train pool 4000 | val 1000 | test 1000 | classes ['glioma', 'meningioma', 'no_tumor', 'pituitary']\n"}
+,{"stream_name":"stdout","time":23.98530811,"data":"label\n"}
+,{"stream_name":"stdout","time":23.985313146,"data":"meningioma    306\n"}
+,{"stream_name":"stdout","time":23.98532198,"data":"pituitary     300\n"}
+,{"stream_name":"stdout","time":23.985325712,"data":"glioma        254\n"}
+,{"stream_name":"stdout","time":23.985328066,"data":"no_tumor      140\n"}
+,{"stream_name":"stdout","time":55.986171657,"data":"PennyLane vs state-vector simulator: max |difference| = 4.17e-07\n"}
+,{"stream_name":"stdout","time":69.837571996,"data":"\n"}
+,{"stream_name":"stdout","time":69.837633404,"data":"=== fraction 0.05 | seed 0 ===\n"}
+,{"stream_name":"stdout","time":100.600364276,"data":"    VAE step 500: loss 398378.7\n"}
+,{"stream_name":"stdout","time":124.623504156,"data":"    VAE step 1000: loss 301.7\n"}
+,{"stream_name":"stdout","time":149.998294194,"data":"    VAE step 1500: loss 172.3\n"}
+,{"stream_name":"stdout","time":175.229689997,"data":"    VAE step 2000: loss 131.8\n"}
+,{"stream_name":"stdout","time":199.923476941,"data":"    VAE step 2500: loss 114.6\n"}
+,{"stream_name":"stdout","time":224.800194777,"data":"    VAE step 3000: loss 108.7\n"}
+,{"stream_name":"stdout","time":225.337202682,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":263.12594144,"data":"    GAN step 400: D -5.697  G 4.273\n"}
+,{"stream_name":"stdout","time":299.069598188,"data":"    GAN step 800: D -7.232  G 7.879\n"}
+,{"stream_name":"stdout","time":335.260112971,"data":"    GAN step 1200: D -6.962  G 10.168\n"}
+,{"stream_name":"stdout","time":371.098000529,"data":"    GAN step 1600: D -6.473  G 11.912\n"}
+,{"stream_name":"stdout","time":407.281166502,"data":"    GAN step 2000: D -6.193  G 13.510\n"}
+,{"stream_name":"stdout","time":407.281214379,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":420.743161588,"data":"    GAN step 400: D -5.520  G 4.481\n"}
+,{"stream_name":"stdout","time":434.356657423,"data":"    GAN step 800: D -6.618  G 8.334\n"}
+,{"stream_name":"stdout","time":447.837610399,"data":"    GAN step 1200: D -5.776  G 10.892\n"}
+,{"stream_name":"stdout","time":461.270355934,"data":"    GAN step 1600: D -5.325  G 13.199\n"}
+,{"stream_name":"stdout","time":474.634616678,"data":"    GAN step 2000: D -5.176  G 14.635\n"}
+,{"stream_name":"stdout","time":475.671377774,"data":"Downloading: \"https://download.pytorch.org/models/resnet18-f37072fd.pth\" to /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth\n"}
+,{"stream_name":"stderr","time":475.672354705,"data":"\r  0%|          | 0.00/44.7M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":475.773055885,"data":"\r  0%|          | 0.00/44.7M [00:00\u003c?, ?B/s]\r 18%|█▊        | 8.00M/44.7M [00:00\u003c00:00, 83.5MB/s]\n"}
+,{"stream_name":"stderr","time":475.873520907,"data":"\r 18%|█▊        | 8.00M/44.7M [00:00\u003c00:00, 83.5MB/s]\r 67%|██████▋   | 29.8M/44.7M [00:00\u003c00:00, 168MB/s] \n"}
+,{"stream_name":"stderr","time":475.938703107,"data":"\r 67%|██████▋   | 29.8M/44.7M [00:00\u003c00:00, 168MB/s] \r100%|██████████| 44.7M/44.7M [00:00\u003c00:00, 176MB/s]\n"}
+,{"stream_name":"stderr","time":475.973595008,"data":"\r100%|██████████| 44.7M/44.7M [00:00\u003c00:00, 176MB/s]\n"}
+,{"stream_name":"stderr","time":475.973623634,"data":"\n"}
+,{"stream_name":"stderr","time":475.973628682,"data":"\n"}
+,{"stream_name":"stdout","time":589.268312488,"data":"  Real-only   val 0.9050 | test acc 0.8050 macro-F1 0.8038 AUC 0.9476\n"}
+,{"stream_name":"stdout","time":595.157094203,"data":"  VAE reconstructions of test images: MSE 0.0794 | Real-only accuracy on them 0.1480\n"}
+,{"stream_name":"stdout","time":595.157130795,"data":"  +Quantum    class fidelity 0.265 | pixel SD 0.201\n"}
+,{"stream_name":"stdout","time":595.157135685,"data":"  +Classical  class fidelity 0.263 | pixel SD 0.215\n"}
+,{"stream_name":"stdout","time":674.304973853,"data":"  +Classical  val 0.8760 | test acc 0.8040 macro-F1 0.8051 AUC 0.9504\n"}
+,{"stream_name":"stdout","time":753.18380214,"data":"  +Quantum    val 0.8740 | test acc 0.7590 macro-F1 0.7577 AUC 0.9152\n"}
+,{"stream_name":"stdout","time":753.183842038,"data":"  unit done in 11.4 min\n"}
+,{"stream_name":"stdout","time":753.183850137,"data":"\n"}
+,{"stream_name":"stdout","time":753.183855718,"data":"=== fraction 0.05 | seed 1 ===\n"}
+,{"stream_name":"stdout","time":780.97000765,"data":"    VAE step 500: loss 3214.0\n"}
+,{"stream_name":"stdout","time":806.042564427,"data":"    VAE step 1000: loss 404.1\n"}
+,{"stream_name":"stdout","time":830.943845473,"data":"    VAE step 1500: loss 256.9\n"}
+,{"stream_name":"stdout","time":855.793220739,"data":"    VAE step 2000: loss 201.9\n"}
+,{"stream_name":"stdout","time":880.629937999,"data":"    VAE step 2500: loss 179.3\n"}
+,{"stream_name":"stdout","time":905.473161208,"data":"    VAE step 3000: loss 170.5\n"}
+,{"stream_name":"stdout","time":905.884318732,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":942.649071371,"data":"    GAN step 400: D -6.459  G 4.849\n"}
+,{"stream_name":"stdout","time":979.351731519,"data":"    GAN step 800: D -7.589  G 8.655\n"}
+,{"stream_name":"stdout","time":1015.864488962,"data":"    GAN step 1200: D -6.919  G 9.885\n"}
+,{"stream_name":"stdout","time":1052.615269623,"data":"    GAN step 1600: D -6.273  G 10.842\n"}
+,{"stream_name":"stdout","time":1089.309856369,"data":"    GAN step 2000: D -5.821  G 11.676\n"}
+,{"stream_name":"stdout","time":1089.309891068,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":1103.210187577,"data":"    GAN step 400: D -5.977  G 4.545\n"}
+,{"stream_name":"stdout","time":1116.913309905,"data":"    GAN step 800: D -6.624  G 7.759\n"}
+,{"stream_name":"stdout","time":1130.669707293,"data":"    GAN step 1200: D -5.426  G 9.111\n"}
+,{"stream_name":"stdout","time":1144.404960497,"data":"    GAN step 1600: D -4.858  G 10.440\n"}
+,{"stream_name":"stdout","time":1158.120189474,"data":"    GAN step 2000: D -4.710  G 11.544\n"}
+,{"stream_name":"stdout","time":1262.734274926,"data":"  Real-only   val 0.8760 | test acc 0.7930 macro-F1 0.8020 AUC 0.9522\n"}
+,{"stream_name":"stdout","time":1268.008318739,"data":"  VAE reconstructions of test images: MSE 0.0728 | Real-only accuracy on them 0.1420\n"}
+,{"stream_name":"stdout","time":1268.008356523,"data":"  +Quantum    class fidelity 0.250 | pixel SD 0.174\n"}
+,{"stream_name":"stdout","time":1268.008361209,"data":"  +Classical  class fidelity 0.250 | pixel SD 0.196\n"}
+,{"stream_name":"stdout","time":1347.259856295,"data":"  +Classical  val 0.8350 | test acc 0.8170 macro-F1 0.8304 AUC 0.9521\n"}
+,{"stream_name":"stdout","time":1426.502311396,"data":"  +Quantum    val 0.8690 | test acc 0.8110 macro-F1 0.8230 AUC 0.9563\n"}
+,{"stream_name":"stdout","time":1426.502361313,"data":"  unit done in 11.2 min\n"}
+,{"stream_name":"stdout","time":1426.502368425,"data":"\n"}
+,{"stream_name":"stdout","time":1426.502373904,"data":"=== fraction 0.05 | seed 2 ===\n"}
+,{"stream_name":"stdout","time":1454.318427841,"data":"    VAE step 500: loss 748.9\n"}
+,{"stream_name":"stdout","time":1479.369345991,"data":"    VAE step 1000: loss 143.2\n"}
+,{"stream_name":"stdout","time":1504.175026283,"data":"    VAE step 1500: loss 90.6\n"}
+,{"stream_name":"stdout","time":1529.138870433,"data":"    VAE step 2000: loss 71.9\n"}
+,{"stream_name":"stdout","time":1554.174776509,"data":"    VAE step 2500: loss 63.0\n"}
+,{"stream_name":"stdout","time":1579.294666497,"data":"    VAE step 3000: loss 60.7\n"}
+,{"stream_name":"stdout","time":1579.708918249,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":1616.56579772,"data":"    GAN step 400: D -6.308  G 4.555\n"}
+,{"stream_name":"stdout","time":1653.235686231,"data":"    GAN step 800: D -7.708  G 8.670\n"}
+,{"stream_name":"stdout","time":1689.817417808,"data":"    GAN step 1200: D -7.324  G 10.243\n"}
+,{"stream_name":"stdout","time":1726.634376005,"data":"    GAN step 1600: D -6.991  G 11.141\n"}
+,{"stream_name":"stdout","time":1763.365684561,"data":"    GAN step 2000: D -6.781  G 11.965\n"}
+,{"stream_name":"stdout","time":1763.365731938,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":1776.973823613,"data":"    GAN step 400: D -5.850  G 4.202\n"}
+,{"stream_name":"stdout","time":1790.767890857,"data":"    GAN step 800: D -7.092  G 7.363\n"}
+,{"stream_name":"stdout","time":1804.496681232,"data":"    GAN step 1200: D -6.491  G 8.974\n"}
+,{"stream_name":"stdout","time":1818.084397635,"data":"    GAN step 1600: D -6.105  G 10.562\n"}
+,{"stream_name":"stdout","time":1831.748952195,"data":"    GAN step 2000: D -5.996  G 11.802\n"}
+,{"stream_name":"stdout","time":1936.964697765,"data":"  Real-only   val 0.9060 | test acc 0.8240 macro-F1 0.8283 AUC 0.9608\n"}
+,{"stream_name":"stdout","time":1942.384718216,"data":"  VAE reconstructions of test images: MSE 0.0682 | Real-only accuracy on them 0.3590\n"}
+,{"stream_name":"stdout","time":1942.384758159,"data":"  +Quantum    class fidelity 0.500 | pixel SD 0.223\n"}
+,{"stream_name":"stdout","time":1942.384763314,"data":"  +Classical  class fidelity 0.468 | pixel SD 0.249\n"}
+,{"stream_name":"stdout","time":2021.80468816,"data":"  +Classical  val 0.8710 | test acc 0.8060 macro-F1 0.8113 AUC 0.9364\n"}
+,{"stream_name":"stdout","time":2101.257663628,"data":"  +Quantum    val 0.8830 | test acc 0.8190 macro-F1 0.8264 AUC 0.9549\n"}
+,{"stream_name":"stdout","time":2101.257703643,"data":"  unit done in 11.2 min\n"}
+,{"stream_name":"stdout","time":2101.257710241,"data":"\n"}
+,{"stream_name":"stdout","time":2101.257715063,"data":"=== fraction 0.05 | seed 3 ===\n"}
+,{"stream_name":"stdout","time":2129.454394086,"data":"    VAE step 500: loss 2089.6\n"}
+,{"stream_name":"stdout","time":2154.560995897,"data":"    VAE step 1000: loss 332.8\n"}
+,{"stream_name":"stdout","time":2179.381512008,"data":"    VAE step 1500: loss 209.6\n"}
+,{"stream_name":"stdout","time":2204.414360609,"data":"    VAE step 2000: loss 166.3\n"}
+,{"stream_name":"stdout","time":2229.519403741,"data":"    VAE step 2500: loss 145.8\n"}
+,{"stream_name":"stdout","time":2254.651317579,"data":"    VAE step 3000: loss 139.9\n"}
+,{"stream_name":"stdout","time":2255.059742342,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":2291.679530321,"data":"    GAN step 400: D -6.027  G 4.757\n"}
+,{"stream_name":"stdout","time":2328.269038951,"data":"    GAN step 800: D -7.366  G 9.533\n"}
+,{"stream_name":"stdout","time":2365.560063442,"data":"    GAN step 1200: D -6.844  G 11.808\n"}
+,{"stream_name":"stdout","time":2402.698909567,"data":"    GAN step 1600: D -6.461  G 13.051\n"}
+,{"stream_name":"stdout","time":2439.629696905,"data":"    GAN step 2000: D -6.279  G 14.409\n"}
+,{"stream_name":"stdout","time":2439.62973699,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":2453.312262488,"data":"    GAN step 400: D -5.742  G 4.797\n"}
+,{"stream_name":"stdout","time":2467.027425245,"data":"    GAN step 800: D -6.869  G 9.705\n"}
+,{"stream_name":"stdout","time":2480.833791177,"data":"    GAN step 1200: D -6.087  G 12.201\n"}
+,{"stream_name":"stdout","time":2494.593283581,"data":"    GAN step 1600: D -5.631  G 13.996\n"}
+,{"stream_name":"stdout","time":2508.413380081,"data":"    GAN step 2000: D -5.492  G 15.640\n"}
+,{"stream_name":"stdout","time":2613.172951223,"data":"  Real-only   val 0.8940 | test acc 0.8570 macro-F1 0.8594 AUC 0.9662\n"}
+,{"stream_name":"stdout","time":2618.629887882,"data":"  VAE reconstructions of test images: MSE 0.0651 | Real-only accuracy on them 0.2040\n"}
+,{"stream_name":"stdout","time":2618.629933789,"data":"  +Quantum    class fidelity 0.315 | pixel SD 0.228\n"}
+,{"stream_name":"stdout","time":2618.629940989,"data":"  +Classical  class fidelity 0.263 | pixel SD 0.227\n"}
+,{"stream_name":"stdout","time":2698.461156415,"data":"  +Classical  val 0.9010 | test acc 0.8370 macro-F1 0.8403 AUC 0.9626\n"}
+,{"stream_name":"stdout","time":2777.882526849,"data":"  +Quantum    val 0.9020 | test acc 0.8250 macro-F1 0.8197 AUC 0.9597\n"}
+,{"stream_name":"stdout","time":2777.882572293,"data":"  unit done in 11.3 min\n"}
+,{"stream_name":"stdout","time":2777.882580307,"data":"\n"}
+,{"stream_name":"stdout","time":2777.882585719,"data":"=== fraction 0.05 | seed 4 ===\n"}
+,{"stream_name":"stdout","time":2805.730103208,"data":"    VAE step 500: loss 679.3\n"}
+,{"stream_name":"stdout","time":2830.92131787,"data":"    VAE step 1000: loss 153.0\n"}
+,{"stream_name":"stdout","time":2855.890800695,"data":"    VAE step 1500: loss 97.3\n"}
+,{"stream_name":"stdout","time":2881.084550118,"data":"    VAE step 2000: loss 75.1\n"}
+,{"stream_name":"stdout","time":2906.327587965,"data":"    VAE step 2500: loss 65.4\n"}
+,{"stream_name":"stdout","time":2931.583824076,"data":"    VAE step 3000: loss 62.6\n"}
+,{"stream_name":"stdout","time":2931.998871844,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":2968.883166086,"data":"    GAN step 400: D -6.247  G 5.000\n"}
+,{"stream_name":"stdout","time":3005.428081418,"data":"    GAN step 800: D -7.749  G 9.503\n"}
+,{"stream_name":"stdout","time":3042.235170744,"data":"    GAN step 1200: D -7.382  G 11.560\n"}
+,{"stream_name":"stdout","time":3078.945593584,"data":"    GAN step 1600: D -7.083  G 12.716\n"}
+,{"stream_name":"stdout","time":3115.640078381,"data":"    GAN step 2000: D -6.873  G 13.432\n"}
+,{"stream_name":"stdout","time":3115.640143683,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":3129.395865423,"data":"    GAN step 400: D -5.993  G 4.912\n"}
+,{"stream_name":"stdout","time":3143.123012571,"data":"    GAN step 800: D -7.198  G 8.494\n"}
+,{"stream_name":"stdout","time":3156.77533434,"data":"    GAN step 1200: D -6.514  G 10.051\n"}
+,{"stream_name":"stdout","time":3170.611441995,"data":"    GAN step 1600: D -6.198  G 11.717\n"}
+,{"stream_name":"stdout","time":3184.185749708,"data":"    GAN step 2000: D -6.156  G 12.717\n"}
+,{"stream_name":"stdout","time":3288.355656864,"data":"  Real-only   val 0.8880 | test acc 0.8150 macro-F1 0.8111 AUC 0.9529\n"}
+,{"stream_name":"stdout","time":3293.801062024,"data":"  VAE reconstructions of test images: MSE 0.0751 | Real-only accuracy on them 0.1450\n"}
+,{"stream_name":"stdout","time":3293.801123693,"data":"  +Quantum    class fidelity 0.250 | pixel SD 0.265\n"}
+,{"stream_name":"stdout","time":3293.801131324,"data":"  +Classical  class fidelity 0.250 | pixel SD 0.260\n"}
+,{"stream_name":"stdout","time":3373.499120283,"data":"  +Classical  val 0.8710 | test acc 0.7890 macro-F1 0.7839 AUC 0.9486\n"}
+,{"stream_name":"stdout","time":3452.774195413,"data":"  +Quantum    val 0.8670 | test acc 0.7700 macro-F1 0.7660 AUC 0.9470\n"}
+,{"stream_name":"stdout","time":3452.774252979,"data":"  unit done in 11.2 min\n"}
+,{"stream_name":"stdout","time":3452.7742687,"data":"\n"}
+,{"stream_name":"stdout","time":3452.774274797,"data":"=== fraction 0.10 | seed 0 ===\n"}
+,{"stream_name":"stdout","time":3481.483836721,"data":"    VAE step 500: loss 242334.8\n"}
+,{"stream_name":"stdout","time":3506.606776805,"data":"    VAE step 1000: loss 441.8\n"}
+,{"stream_name":"stdout","time":3531.476701253,"data":"    VAE step 1500: loss 299.2\n"}
+,{"stream_name":"stdout","time":3556.468792818,"data":"    VAE step 2000: loss 237.5\n"}
+,{"stream_name":"stdout","time":3581.500321825,"data":"    VAE step 2500: loss 210.0\n"}
+,{"stream_name":"stdout","time":3606.601857858,"data":"    VAE step 3000: loss 200.4\n"}
+,{"stream_name":"stdout","time":3607.034774083,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":3643.667470848,"data":"    GAN step 400: D -5.487  G 4.285\n"}
+,{"stream_name":"stdout","time":3680.098007859,"data":"    GAN step 800: D -6.909  G 8.646\n"}
+,{"stream_name":"stdout","time":3716.764920623,"data":"    GAN step 1200: D -6.656  G 11.488\n"}
+,{"stream_name":"stdout","time":3753.409642565,"data":"    GAN step 1600: D -6.172  G 13.172\n"}
+,{"stream_name":"stdout","time":3789.901289631,"data":"    GAN step 2000: D -5.935  G 14.691\n"}
+,{"stream_name":"stdout","time":3789.901346903,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":3803.625358487,"data":"    GAN step 400: D -5.315  G 4.565\n"}
+,{"stream_name":"stdout","time":3817.34211436,"data":"    GAN step 800: D -6.526  G 10.096\n"}
+,{"stream_name":"stdout","time":3831.209769715,"data":"    GAN step 1200: D -5.659  G 13.393\n"}
+,{"stream_name":"stdout","time":3845.006356711,"data":"    GAN step 1600: D -5.028  G 15.211\n"}
+,{"stream_name":"stdout","time":3858.790125528,"data":"    GAN step 2000: D -4.898  G 16.593\n"}
+,{"stream_name":"stdout","time":3957.158894891,"data":"  Real-only   val 0.9250 | test acc 0.8310 macro-F1 0.8248 AUC 0.9629\n"}
+,{"stream_name":"stdout","time":3962.69839457,"data":"  VAE reconstructions of test images: MSE 0.0541 | Real-only accuracy on them 0.1470\n"}
+,{"stream_name":"stdout","time":3962.69847471,"data":"  +Quantum    class fidelity 0.253 | pixel SD 0.192\n"}
+,{"stream_name":"stdout","time":3962.698487321,"data":"  +Classical  class fidelity 0.252 | pixel SD 0.212\n"}
+,{"stream_name":"stdout","time":4042.086448262,"data":"  +Classical  val 0.9090 | test acc 0.8190 macro-F1 0.8156 AUC 0.9562\n"}
+,{"stream_name":"stdout","time":4120.843242447,"data":"  +Quantum    val 0.9230 | test acc 0.8500 macro-F1 0.8486 AUC 0.9709\n"}
+,{"stream_name":"stdout","time":4120.843287975,"data":"  unit done in 11.1 min\n"}
+,{"stream_name":"stdout","time":4120.843295073,"data":"\n"}
+,{"stream_name":"stdout","time":4120.843299747,"data":"=== fraction 0.10 | seed 1 ===\n"}
+,{"stream_name":"stdout","time":4149.857150504,"data":"    VAE step 500: loss 2832.1\n"}
+,{"stream_name":"stdout","time":4174.917554864,"data":"    VAE step 1000: loss 523.0\n"}
+,{"stream_name":"stdout","time":4199.683387405,"data":"    VAE step 1500: loss 370.8\n"}
+,{"stream_name":"stdout","time":4224.635581009,"data":"    VAE step 2000: loss 308.2\n"}
+,{"stream_name":"stdout","time":4249.709255283,"data":"    VAE step 2500: loss 280.2\n"}
+,{"stream_name":"stdout","time":4274.686599007,"data":"    VAE step 3000: loss 269.4\n"}
+,{"stream_name":"stdout","time":4275.111390717,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":4311.080921971,"data":"    GAN step 400: D -6.193  G 4.747\n"}
+,{"stream_name":"stdout","time":4347.394743322,"data":"    GAN step 800: D -7.511  G 9.471\n"}
+,{"stream_name":"stdout","time":4384.253609339,"data":"    GAN step 1200: D -7.014  G 12.060\n"}
+,{"stream_name":"stdout","time":4420.84236991,"data":"    GAN step 1600: D -6.450  G 13.390\n"}
+,{"stream_name":"stdout","time":4457.529054465,"data":"    GAN step 2000: D -6.016  G 14.676\n"}
+,{"stream_name":"stdout","time":4457.529089922,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":4471.309160446,"data":"    GAN step 400: D -5.691  G 4.484\n"}
+,{"stream_name":"stdout","time":4485.022719419,"data":"    GAN step 800: D -6.370  G 8.310\n"}
+,{"stream_name":"stdout","time":4498.728087874,"data":"    GAN step 1200: D -5.281  G 10.646\n"}
+,{"stream_name":"stdout","time":4512.463954098,"data":"    GAN step 1600: D -4.808  G 12.756\n"}
+,{"stream_name":"stdout","time":4526.107055562,"data":"    GAN step 2000: D -4.611  G 14.374\n"}
+,{"stream_name":"stdout","time":4623.322288952,"data":"  Real-only   val 0.9170 | test acc 0.8540 macro-F1 0.8531 AUC 0.9706\n"}
+,{"stream_name":"stdout","time":4628.648773675,"data":"  VAE reconstructions of test images: MSE 0.0466 | Real-only accuracy on them 0.1850\n"}
+,{"stream_name":"stdout","time":4628.648824018,"data":"  +Quantum    class fidelity 0.349 | pixel SD 0.160\n"}
+,{"stream_name":"stdout","time":4628.648831088,"data":"  +Classical  class fidelity 0.273 | pixel SD 0.182\n"}
+,{"stream_name":"stdout","time":4707.784310954,"data":"  +Classical  val 0.9110 | test acc 0.8720 macro-F1 0.8764 AUC 0.9685\n"}
+,{"stream_name":"stdout","time":4786.655379594,"data":"  +Quantum    val 0.9120 | test acc 0.8510 macro-F1 0.8492 AUC 0.9716\n"}
+,{"stream_name":"stdout","time":4786.655416275,"data":"  unit done in 11.1 min\n"}
+,{"stream_name":"stdout","time":4786.655422438,"data":"\n"}
+,{"stream_name":"stdout","time":4786.655427869,"data":"=== fraction 0.10 | seed 2 ===\n"}
+,{"stream_name":"stdout","time":4815.368896615,"data":"    VAE step 500: loss 869.2\n"}
+,{"stream_name":"stdout","time":4840.461871939,"data":"    VAE step 1000: loss 314.7\n"}
+,{"stream_name":"stdout","time":4865.272638949,"data":"    VAE step 1500: loss 208.8\n"}
+,{"stream_name":"stdout","time":4890.180430186,"data":"    VAE step 2000: loss 168.7\n"}
+,{"stream_name":"stdout","time":4915.122526178,"data":"    VAE step 2500: loss 149.1\n"}
+,{"stream_name":"stdout","time":4940.17388149,"data":"    VAE step 3000: loss 143.5\n"}
+,{"stream_name":"stdout","time":4940.603855338,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":4976.90895643,"data":"    GAN step 400: D -6.053  G 4.613\n"}
+,{"stream_name":"stdout","time":5013.467911168,"data":"    GAN step 800: D -7.334  G 9.248\n"}
+,{"stream_name":"stdout","time":5049.795520289,"data":"    GAN step 1200: D -6.846  G 11.385\n"}
+,{"stream_name":"stdout","time":5086.211022634,"data":"    GAN step 1600: D -6.496  G 12.686\n"}
+,{"stream_name":"stdout","time":5122.537164816,"data":"    GAN step 2000: D -6.250  G 13.576\n"}
+,{"stream_name":"stdout","time":5122.537207612,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":5136.202125356,"data":"    GAN step 400: D -5.557  G 4.167\n"}
+,{"stream_name":"stdout","time":5149.843329889,"data":"    GAN step 800: D -6.628  G 7.774\n"}
+,{"stream_name":"stdout","time":5163.403270945,"data":"    GAN step 1200: D -5.866  G 9.682\n"}
+,{"stream_name":"stdout","time":5177.054949367,"data":"    GAN step 1600: D -5.575  G 11.326\n"}
+,{"stream_name":"stdout","time":5190.732299467,"data":"    GAN step 2000: D -5.468  G 12.712\n"}
+,{"stream_name":"stdout","time":5288.142341019,"data":"  Real-only   val 0.9250 | test acc 0.8460 macro-F1 0.8424 AUC 0.9684\n"}
+,{"stream_name":"stdout","time":5293.585265306,"data":"  VAE reconstructions of test images: MSE 0.0564 | Real-only accuracy on them 0.1560\n"}
+,{"stream_name":"stdout","time":5293.585307725,"data":"  +Quantum    class fidelity 0.251 | pixel SD 0.223\n"}
+,{"stream_name":"stdout","time":5293.585315317,"data":"  +Classical  class fidelity 0.256 | pixel SD 0.208\n"}
+,{"stream_name":"stdout","time":5372.565156283,"data":"  +Classical  val 0.9190 | test acc 0.8340 macro-F1 0.8329 AUC 0.9702\n"}
+,{"stream_name":"stdout","time":5451.813683505,"data":"  +Quantum    val 0.9060 | test acc 0.8130 macro-F1 0.8096 AUC 0.9522\n"}
+,{"stream_name":"stdout","time":5451.813730797,"data":"  unit done in 11.1 min\n"}
+,{"stream_name":"stdout","time":5451.813737208,"data":"\n"}
+,{"stream_name":"stdout","time":5451.813742616,"data":"=== fraction 0.10 | seed 3 ===\n"}
+,{"stream_name":"stdout","time":5480.375643997,"data":"    VAE step 500: loss 5164.6\n"}
+,{"stream_name":"stdout","time":5505.541657056,"data":"    VAE step 1000: loss 458.4\n"}
+,{"stream_name":"stdout","time":5530.3633112,"data":"    VAE step 1500: loss 301.7\n"}
+,{"stream_name":"stdout","time":5555.321353174,"data":"    VAE step 2000: loss 238.3\n"}
+,{"stream_name":"stdout","time":5580.443820392,"data":"    VAE step 2500: loss 211.7\n"}
+,{"stream_name":"stdout","time":5605.550900824,"data":"    VAE step 3000: loss 203.1\n"}
+,{"stream_name":"stdout","time":5605.977703703,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":5642.988199342,"data":"    GAN step 400: D -6.036  G 4.847\n"}
+,{"stream_name":"stdout","time":5679.814210848,"data":"    GAN step 800: D -7.315  G 9.363\n"}
+,{"stream_name":"stdout","time":5716.617945755,"data":"    GAN step 1200: D -6.633  G 11.633\n"}
+,{"stream_name":"stdout","time":5753.382542927,"data":"    GAN step 1600: D -6.242  G 12.922\n"}
+,{"stream_name":"stdout","time":5789.434766823,"data":"    GAN step 2000: D -6.033  G 14.371\n"}
+,{"stream_name":"stdout","time":5789.434808499,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":5803.039770343,"data":"    GAN step 400: D -5.795  G 4.936\n"}
+,{"stream_name":"stdout","time":5816.59213747,"data":"    GAN step 800: D -6.894  G 9.875\n"}
+,{"stream_name":"stdout","time":5830.249663763,"data":"    GAN step 1200: D -5.905  G 12.156\n"}
+,{"stream_name":"stdout","time":5843.661684213,"data":"    GAN step 1600: D -5.380  G 14.078\n"}
+,{"stream_name":"stdout","time":5857.213434682,"data":"    GAN step 2000: D -5.255  G 15.676\n"}
+,{"stream_name":"stdout","time":5954.47748049,"data":"  Real-only   val 0.9320 | test acc 0.8950 macro-F1 0.8981 AUC 0.9847\n"}
+,{"stream_name":"stdout","time":5959.858922238,"data":"  VAE reconstructions of test images: MSE 0.0497 | Real-only accuracy on them 0.1500\n"}
+,{"stream_name":"stdout","time":5959.858972379,"data":"  +Quantum    class fidelity 0.253 | pixel SD 0.216\n"}
+,{"stream_name":"stdout","time":5959.858977373,"data":"  +Classical  class fidelity 0.254 | pixel SD 0.205\n"}
+,{"stream_name":"stdout","time":6038.769218951,"data":"  +Classical  val 0.9080 | test acc 0.8790 macro-F1 0.8784 AUC 0.9833\n"}
+,{"stream_name":"stdout","time":6117.3241509,"data":"  +Quantum    val 0.9290 | test acc 0.8670 macro-F1 0.8647 AUC 0.9769\n"}
+,{"stream_name":"stdout","time":6117.324187288,"data":"  unit done in 11.1 min\n"}
+,{"stream_name":"stdout","time":6117.324193541,"data":"\n"}
+,{"stream_name":"stdout","time":6117.324198511,"data":"=== fraction 0.10 | seed 4 ===\n"}
+,{"stream_name":"stdout","time":6145.813939939,"data":"    VAE step 500: loss 3769.5\n"}
+,{"stream_name":"stdout","time":6170.884983743,"data":"    VAE step 1000: loss 380.4\n"}
+,{"stream_name":"stdout","time":6195.688299712,"data":"    VAE step 1500: loss 234.2\n"}
+,{"stream_name":"stdout","time":6220.654823701,"data":"    VAE step 2000: loss 183.6\n"}
+,{"stream_name":"stdout","time":6245.715846022,"data":"    VAE step 2500: loss 161.7\n"}
+,{"stream_name":"stdout","time":6270.824282878,"data":"    VAE step 3000: loss 155.0\n"}
+,{"stream_name":"stdout","time":6271.253058334,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":6307.146999916,"data":"    GAN step 400: D -5.983  G 5.028\n"}
+,{"stream_name":"stdout","time":6343.08012326,"data":"    GAN step 800: D -7.410  G 10.132\n"}
+,{"stream_name":"stdout","time":6378.802197163,"data":"    GAN step 1200: D -7.088  G 12.566\n"}
+,{"stream_name":"stdout","time":6414.482353507,"data":"    GAN step 1600: D -6.749  G 13.918\n"}
+,{"stream_name":"stdout","time":6450.238392698,"data":"    GAN step 2000: D -6.532  G 15.229\n"}
+,{"stream_name":"stdout","time":6450.238451763,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":6463.630857605,"data":"    GAN step 400: D -5.721  G 5.001\n"}
+,{"stream_name":"stdout","time":6477.089350534,"data":"    GAN step 800: D -6.787  G 9.684\n"}
+,{"stream_name":"stdout","time":6490.459010631,"data":"    GAN step 1200: D -6.031  G 12.095\n"}
+,{"stream_name":"stdout","time":6503.919912136,"data":"    GAN step 1600: D -5.638  G 14.036\n"}
+,{"stream_name":"stdout","time":6517.323043191,"data":"    GAN step 2000: D -5.568  G 15.463\n"}
+,{"stream_name":"stdout","time":6613.051553086,"data":"  Real-only   val 0.9180 | test acc 0.8500 macro-F1 0.8463 AUC 0.9664\n"}
+,{"stream_name":"stdout","time":6618.491091084,"data":"  VAE reconstructions of test images: MSE 0.0526 | Real-only accuracy on them 0.1580\n"}
+,{"stream_name":"stdout","time":6618.491127593,"data":"  +Quantum    class fidelity 0.321 | pixel SD 0.205\n"}
+,{"stream_name":"stdout","time":6618.491133027,"data":"  +Classical  class fidelity 0.301 | pixel SD 0.242\n"}
+,{"stream_name":"stdout","time":6696.852156253,"data":"  +Classical  val 0.9100 | test acc 0.8600 macro-F1 0.8593 AUC 0.9694\n"}
+,{"stream_name":"stdout","time":6775.191709384,"data":"  +Quantum    val 0.8990 | test acc 0.8200 macro-F1 0.8160 AUC 0.9571\n"}
+,{"stream_name":"stdout","time":6775.191751657,"data":"  unit done in 11.0 min\n"}
+,{"stream_name":"stdout","time":6775.191757751,"data":"\n"}
+,{"stream_name":"stdout","time":6775.191761084,"data":"=== fraction 0.25 | seed 0 ===\n"}
+,{"stream_name":"stdout","time":6808.403191818,"data":"    VAE step 500: loss 343538.4\n"}
+,{"stream_name":"stdout","time":6833.542314136,"data":"    VAE step 1000: loss 524.0\n"}
+,{"stream_name":"stdout","time":6858.234275589,"data":"    VAE step 1500: loss 380.6\n"}
+,{"stream_name":"stdout","time":6883.125562175,"data":"    VAE step 2000: loss 318.5\n"}
+,{"stream_name":"stdout","time":6908.25818204,"data":"    VAE step 2500: loss 283.8\n"}
+,{"stream_name":"stdout","time":6933.252279275,"data":"    VAE step 3000: loss 273.3\n"}
+,{"stream_name":"stdout","time":6933.776067052,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":6970.291405614,"data":"    GAN step 400: D -5.689  G 4.349\n"}
+,{"stream_name":"stdout","time":7006.594531687,"data":"    GAN step 800: D -7.181  G 8.454\n"}
+,{"stream_name":"stdout","time":7043.273576292,"data":"    GAN step 1200: D -6.888  G 10.729\n"}
+,{"stream_name":"stdout","time":7079.744652279,"data":"    GAN step 1600: D -6.433  G 12.653\n"}
+,{"stream_name":"stdout","time":7116.364536761,"data":"    GAN step 2000: D -6.061  G 14.128\n"}
+,{"stream_name":"stdout","time":7116.364571946,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":7129.999201869,"data":"    GAN step 400: D -5.414  G 4.538\n"}
+,{"stream_name":"stdout","time":7143.593739222,"data":"    GAN step 800: D -6.534  G 9.368\n"}
+,{"stream_name":"stdout","time":7157.387614412,"data":"    GAN step 1200: D -5.551  G 11.908\n"}
+,{"stream_name":"stdout","time":7171.475444141,"data":"    GAN step 1600: D -4.981  G 13.902\n"}
+,{"stream_name":"stdout","time":7185.142688145,"data":"    GAN step 2000: D -4.815  G 15.414\n"}
+,{"stream_name":"stdout","time":7276.844863302,"data":"  Real-only   val 0.9450 | test acc 0.9050 macro-F1 0.9005 AUC 0.9870\n"}
+,{"stream_name":"stdout","time":7282.306997972,"data":"  VAE reconstructions of test images: MSE 0.0368 | Real-only accuracy on them 0.2150\n"}
+,{"stream_name":"stdout","time":7282.307063274,"data":"  +Quantum    class fidelity 0.383 | pixel SD 0.169\n"}
+,{"stream_name":"stdout","time":7282.307070349,"data":"  +Classical  class fidelity 0.347 | pixel SD 0.201\n"}
+,{"stream_name":"stdout","time":7361.172943348,"data":"  +Classical  val 0.9370 | test acc 0.8980 macro-F1 0.8970 AUC 0.9878\n"}
+,{"stream_name":"stdout","time":7439.866284869,"data":"  +Quantum    val 0.9220 | test acc 0.9010 macro-F1 0.9047 AUC 0.9865\n"}
+,{"stream_name":"stdout","time":7439.866319287,"data":"  unit done in 11.1 min\n"}
+,{"stream_name":"stdout","time":7439.86632479,"data":"\n"}
+,{"stream_name":"stdout","time":7439.866329247,"data":"=== fraction 0.25 | seed 1 ===\n"}
+,{"stream_name":"stdout","time":7472.797899188,"data":"    VAE step 500: loss 3788.3\n"}
+,{"stream_name":"stdout","time":7497.929859823,"data":"    VAE step 1000: loss 586.2\n"}
+,{"stream_name":"stdout","time":7522.569503237,"data":"    VAE step 1500: loss 411.0\n"}
+,{"stream_name":"stdout","time":7547.443743115,"data":"    VAE step 2000: loss 333.3\n"}
+,{"stream_name":"stdout","time":7572.529874371,"data":"    VAE step 2500: loss 299.9\n"}
+,{"stream_name":"stdout","time":7597.488754991,"data":"    VAE step 3000: loss 285.9\n"}
+,{"stream_name":"stdout","time":7598.011952947,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":7634.725565396,"data":"    GAN step 400: D -6.084  G 4.938\n"}
+,{"stream_name":"stdout","time":7671.507419459,"data":"    GAN step 800: D -7.376  G 9.918\n"}
+,{"stream_name":"stdout","time":7707.961796192,"data":"    GAN step 1200: D -6.821  G 12.515\n"}
+,{"stream_name":"stdout","time":7744.713827535,"data":"    GAN step 1600: D -6.223  G 14.433\n"}
+,{"stream_name":"stdout","time":7781.6631759,"data":"    GAN step 2000: D -5.770  G 16.212\n"}
+,{"stream_name":"stdout","time":7781.663226674,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":7795.360580457,"data":"    GAN step 400: D -5.574  G 4.421\n"}
+,{"stream_name":"stdout","time":7809.089108709,"data":"    GAN step 800: D -6.335  G 8.376\n"}
+,{"stream_name":"stdout","time":7822.807628596,"data":"    GAN step 1200: D -5.340  G 10.682\n"}
+,{"stream_name":"stdout","time":7836.624049771,"data":"    GAN step 1600: D -4.983  G 12.534\n"}
+,{"stream_name":"stdout","time":7850.223738541,"data":"    GAN step 2000: D -4.872  G 14.000\n"}
+,{"stream_name":"stdout","time":7941.895936653,"data":"  Real-only   val 0.9630 | test acc 0.9320 macro-F1 0.9327 AUC 0.9938\n"}
+,{"stream_name":"stdout","time":7947.347122117,"data":"  VAE reconstructions of test images: MSE 0.0362 | Real-only accuracy on them 0.3110\n"}
+,{"stream_name":"stdout","time":7947.347160238,"data":"  +Quantum    class fidelity 0.475 | pixel SD 0.165\n"}
+,{"stream_name":"stdout","time":7947.347164933,"data":"  +Classical  class fidelity 0.331 | pixel SD 0.183\n"}
+,{"stream_name":"stdout","time":8026.666075101,"data":"  +Classical  val 0.9460 | test acc 0.9080 macro-F1 0.9076 AUC 0.9881\n"}
+,{"stream_name":"stdout","time":8105.434341999,"data":"  +Quantum    val 0.9530 | test acc 0.9260 macro-F1 0.9288 AUC 0.9918\n"}
+,{"stream_name":"stdout","time":8105.434384888,"data":"  unit done in 11.1 min\n"}
+,{"stream_name":"stdout","time":8105.434391509,"data":"\n"}
+,{"stream_name":"stdout","time":8105.434396093,"data":"=== fraction 0.25 | seed 2 ===\n"}
+,{"stream_name":"stdout","time":8137.831403273,"data":"    VAE step 500: loss 859.6\n"}
+,{"stream_name":"stdout","time":8162.973729969,"data":"    VAE step 1000: loss 372.6\n"}
+,{"stream_name":"stdout","time":8187.68183684,"data":"    VAE step 1500: loss 276.2\n"}
+,{"stream_name":"stdout","time":8212.501222832,"data":"    VAE step 2000: loss 230.7\n"}
+,{"stream_name":"stdout","time":8237.571197009,"data":"    VAE step 2500: loss 208.4\n"}
+,{"stream_name":"stdout","time":8262.497659557,"data":"    VAE step 3000: loss 201.2\n"}
+,{"stream_name":"stdout","time":8263.025694626,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":8299.504799127,"data":"    GAN step 400: D -5.972  G 4.676\n"}
+,{"stream_name":"stdout","time":8336.420878974,"data":"    GAN step 800: D -7.457  G 9.753\n"}
+,{"stream_name":"stdout","time":8373.146554052,"data":"    GAN step 1200: D -7.094  G 12.458\n"}
+,{"stream_name":"stdout","time":8409.943815548,"data":"    GAN step 1600: D -6.736  G 13.926\n"}
+,{"stream_name":"stdout","time":8446.348536934,"data":"    GAN step 2000: D -6.637  G 15.310\n"}
+,{"stream_name":"stdout","time":8446.348576622,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":8460.049816734,"data":"    GAN step 400: D -5.432  G 4.036\n"}
+,{"stream_name":"stdout","time":8473.729489649,"data":"    GAN step 800: D -6.590  G 7.623\n"}
+,{"stream_name":"stdout","time":8487.383952978,"data":"    GAN step 1200: D -6.141  G 9.947\n"}
+,{"stream_name":"stdout","time":8501.126279491,"data":"    GAN step 1600: D -5.915  G 11.557\n"}
+,{"stream_name":"stdout","time":8514.922799565,"data":"    GAN step 2000: D -5.829  G 12.880\n"}
+,{"stream_name":"stdout","time":8605.943344445,"data":"  Real-only   val 0.9530 | test acc 0.8960 macro-F1 0.8903 AUC 0.9891\n"}
+,{"stream_name":"stdout","time":8611.248134695,"data":"  VAE reconstructions of test images: MSE 0.0356 | Real-only accuracy on them 0.2860\n"}
+,{"stream_name":"stdout","time":8611.248192503,"data":"  +Quantum    class fidelity 0.365 | pixel SD 0.196\n"}
+,{"stream_name":"stdout","time":8611.248199087,"data":"  +Classical  class fidelity 0.370 | pixel SD 0.202\n"}
+,{"stream_name":"stdout","time":8690.131265764,"data":"  +Classical  val 0.9540 | test acc 0.8960 macro-F1 0.8927 AUC 0.9851\n"}
+,{"stream_name":"stdout","time":8768.690250172,"data":"  +Quantum    val 0.9450 | test acc 0.8530 macro-F1 0.8453 AUC 0.9701\n"}
+,{"stream_name":"stdout","time":8768.690292784,"data":"  unit done in 11.1 min\n"}
+,{"stream_name":"stdout","time":8768.690298624,"data":"\n"}
+,{"stream_name":"stdout","time":8768.690302872,"data":"=== fraction 0.25 | seed 3 ===\n"}
+,{"stream_name":"stdout","time":8800.292729512,"data":"    VAE step 500: loss 4324.4\n"}
+,{"stream_name":"stdout","time":8825.416219455,"data":"    VAE step 1000: loss 553.4\n"}
+,{"stream_name":"stdout","time":8850.137122167,"data":"    VAE step 1500: loss 400.4\n"}
+,{"stream_name":"stdout","time":8875.000177363,"data":"    VAE step 2000: loss 332.1\n"}
+,{"stream_name":"stdout","time":8900.089954773,"data":"    VAE step 2500: loss 298.8\n"}
+,{"stream_name":"stdout","time":8925.103885281,"data":"    VAE step 3000: loss 286.0\n"}
+,{"stream_name":"stdout","time":8925.631083075,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":8962.207293089,"data":"    GAN step 400: D -5.903  G 4.821\n"}
+,{"stream_name":"stdout","time":8998.826654253,"data":"    GAN step 800: D -7.096  G 9.803\n"}
+,{"stream_name":"stdout","time":9035.608830112,"data":"    GAN step 1200: D -6.525  G 12.743\n"}
+,{"stream_name":"stdout","time":9071.977756649,"data":"    GAN step 1600: D -6.080  G 14.679\n"}
+,{"stream_name":"stdout","time":9108.389300463,"data":"    GAN step 2000: D -5.839  G 16.136\n"}
+,{"stream_name":"stdout","time":9108.389336192,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":9122.087515607,"data":"    GAN step 400: D -5.621  G 4.817\n"}
+,{"stream_name":"stdout","time":9135.7341819,"data":"    GAN step 800: D -6.684  G 9.745\n"}
+,{"stream_name":"stdout","time":9149.437781123,"data":"    GAN step 1200: D -5.700  G 12.240\n"}
+,{"stream_name":"stdout","time":9163.195557913,"data":"    GAN step 1600: D -5.108  G 14.735\n"}
+,{"stream_name":"stdout","time":9176.873802184,"data":"    GAN step 2000: D -4.902  G 16.779\n"}
+,{"stream_name":"stdout","time":9267.636497787,"data":"  Real-only   val 0.9530 | test acc 0.9320 macro-F1 0.9352 AUC 0.9943\n"}
+,{"stream_name":"stdout","time":9273.041969369,"data":"  VAE reconstructions of test images: MSE 0.0385 | Real-only accuracy on them 0.2880\n"}
+,{"stream_name":"stdout","time":9273.04201937,"data":"  +Quantum    class fidelity 0.348 | pixel SD 0.179\n"}
+,{"stream_name":"stdout","time":9273.042026929,"data":"  +Classical  class fidelity 0.304 | pixel SD 0.183\n"}
+,{"stream_name":"stdout","time":9352.068399564,"data":"  +Classical  val 0.9380 | test acc 0.9310 macro-F1 0.9298 AUC 0.9939\n"}
+,{"stream_name":"stdout","time":9430.850988028,"data":"  +Quantum    val 0.9470 | test acc 0.9330 macro-F1 0.9402 AUC 0.9936\n"}
+,{"stream_name":"stdout","time":9430.851027483,"data":"  unit done in 11.0 min\n"}
+,{"stream_name":"stdout","time":9430.851033689,"data":"\n"}
+,{"stream_name":"stdout","time":9430.851037944,"data":"=== fraction 0.25 | seed 4 ===\n"}
+,{"stream_name":"stdout","time":9461.833602836,"data":"    VAE step 500: loss 1028.4\n"}
+,{"stream_name":"stdout","time":9486.934680435,"data":"    VAE step 1000: loss 497.1\n"}
+,{"stream_name":"stdout","time":9511.748211044,"data":"    VAE step 1500: loss 368.5\n"}
+,{"stream_name":"stdout","time":9536.732517736,"data":"    VAE step 2000: loss 303.2\n"}
+,{"stream_name":"stdout","time":9561.922210729,"data":"    VAE step 2500: loss 272.9\n"}
+,{"stream_name":"stdout","time":9587.078749696,"data":"    VAE step 3000: loss 261.5\n"}
+,{"stream_name":"stdout","time":9587.611281772,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":9624.32537958,"data":"    GAN step 400: D -6.048  G 5.022\n"}
+,{"stream_name":"stdout","time":9661.361443689,"data":"    GAN step 800: D -7.393  G 9.763\n"}
+,{"stream_name":"stdout","time":9697.91921949,"data":"    GAN step 1200: D -6.942  G 12.331\n"}
+,{"stream_name":"stdout","time":9734.731479708,"data":"    GAN step 1600: D -6.433  G 13.947\n"}
+,{"stream_name":"stdout","time":9771.425111348,"data":"    GAN step 2000: D -6.214  G 15.265\n"}
+,{"stream_name":"stdout","time":9771.425153475,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":9785.0732874,"data":"    GAN step 400: D -5.896  G 5.039\n"}
+,{"stream_name":"stdout","time":9798.732890542,"data":"    GAN step 800: D -6.792  G 9.217\n"}
+,{"stream_name":"stdout","time":9812.569971281,"data":"    GAN step 1200: D -5.835  G 11.419\n"}
+,{"stream_name":"stdout","time":9826.229373494,"data":"    GAN step 1600: D -5.184  G 13.286\n"}
+,{"stream_name":"stdout","time":9839.925603357,"data":"    GAN step 2000: D -5.023  G 14.545\n"}
+,{"stream_name":"stdout","time":9931.286058173,"data":"  Real-only   val 0.9420 | test acc 0.9100 macro-F1 0.9137 AUC 0.9886\n"}
+,{"stream_name":"stdout","time":9936.698762828,"data":"  VAE reconstructions of test images: MSE 0.0355 | Real-only accuracy on them 0.3300\n"}
+,{"stream_name":"stdout","time":9936.698801755,"data":"  +Quantum    class fidelity 0.460 | pixel SD 0.172\n"}
+,{"stream_name":"stdout","time":9936.698806972,"data":"  +Classical  class fidelity 0.432 | pixel SD 0.200\n"}
+,{"stream_name":"stdout","time":10015.946523456,"data":"  +Classical  val 0.9360 | test acc 0.9030 macro-F1 0.9025 AUC 0.9822\n"}
+,{"stream_name":"stdout","time":10094.623861872,"data":"  +Quantum    val 0.9340 | test acc 0.9100 macro-F1 0.9081 AUC 0.9856\n"}
+,{"stream_name":"stdout","time":10094.623912645,"data":"  unit done in 11.1 min\n"}
+,{"stream_name":"stdout","time":10094.62391913,"data":"\n"}
+,{"stream_name":"stdout","time":10094.623924174,"data":"=== fraction 1.00 | seed 0 ===\n"}
+,{"stream_name":"stdout","time":10143.978513789,"data":"    VAE step 500: loss 61279693.3\n"}
+,{"stream_name":"stdout","time":10169.302707574,"data":"    VAE step 1000: loss 557.7\n"}
+,{"stream_name":"stdout","time":10193.958301909,"data":"    VAE step 1500: loss 447.2\n"}
+,{"stream_name":"stdout","time":10218.791413893,"data":"    VAE step 2000: loss 393.6\n"}
+,{"stream_name":"stdout","time":10243.918132138,"data":"    VAE step 2500: loss 365.0\n"}
+,{"stream_name":"stdout","time":10268.897885638,"data":"    VAE step 3000: loss 353.4\n"}
+,{"stream_name":"stdout","time":10269.830397734,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":10306.35041203,"data":"    GAN step 400: D -5.810  G 4.525\n"}
+,{"stream_name":"stdout","time":10343.108719167,"data":"    GAN step 800: D -7.301  G 8.845\n"}
+,{"stream_name":"stdout","time":10379.597784844,"data":"    GAN step 1200: D -6.939  G 11.236\n"}
+,{"stream_name":"stdout","time":10416.319420809,"data":"    GAN step 1600: D -6.486  G 12.641\n"}
+,{"stream_name":"stdout","time":10453.049901738,"data":"    GAN step 2000: D -6.158  G 13.894\n"}
+,{"stream_name":"stdout","time":10453.049940634,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":10466.604632155,"data":"    GAN step 400: D -5.526  G 4.688\n"}
+,{"stream_name":"stdout","time":10480.364887386,"data":"    GAN step 800: D -6.618  G 9.263\n"}
+,{"stream_name":"stdout","time":10494.014301114,"data":"    GAN step 1200: D -5.476  G 11.455\n"}
+,{"stream_name":"stdout","time":10507.745393242,"data":"    GAN step 1600: D -4.837  G 13.246\n"}
+,{"stream_name":"stdout","time":10521.494336369,"data":"    GAN step 2000: D -4.733  G 14.729\n"}
+,{"stream_name":"stdout","time":10639.974905694,"data":"  Real-only   val 0.9740 | test acc 0.9620 macro-F1 0.9638 AUC 0.9977\n"}
+,{"stream_name":"stdout","time":10645.392518716,"data":"  VAE reconstructions of test images: MSE 0.0264 | Real-only accuracy on them 0.5040\n"}
+,{"stream_name":"stdout","time":10645.392581643,"data":"  +Quantum    class fidelity 0.544 | pixel SD 0.158\n"}
+,{"stream_name":"stdout","time":10645.392588893,"data":"  +Classical  class fidelity 0.527 | pixel SD 0.182\n"}
+,{"stream_name":"stdout","time":10772.723499552,"data":"  +Classical  val 0.9650 | test acc 0.9570 macro-F1 0.9594 AUC 0.9972\n"}
+,{"stream_name":"stdout","time":10900.56108165,"data":"  +Quantum    val 0.9730 | test acc 0.9640 macro-F1 0.9659 AUC 0.9983\n"}
+,{"stream_name":"stdout","time":10900.561163032,"data":"  unit done in 13.4 min\n"}
+,{"stream_name":"stdout","time":10900.561172523,"data":"\n"}
+,{"stream_name":"stdout","time":10900.561178488,"data":"=== fraction 1.00 | seed 1 ===\n"}
+,{"stream_name":"stdout","time":10940.378305543,"data":"    VAE step 500: loss 9972.3\n"}
+,{"stream_name":"stdout","time":10965.761881135,"data":"    VAE step 1000: loss 602.7\n"}
+,{"stream_name":"stdout","time":10990.439128845,"data":"    VAE step 1500: loss 490.5\n"}
+,{"stream_name":"stdout","time":11015.248595382,"data":"    VAE step 2000: loss 433.7\n"}
+,{"stream_name":"stdout","time":11040.319470366,"data":"    VAE step 2500: loss 401.9\n"}
+,{"stream_name":"stdout","time":11065.279453129,"data":"    VAE step 3000: loss 390.7\n"}
+,{"stream_name":"stdout","time":11066.217770911,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":11103.119246665,"data":"    GAN step 400: D -6.159  G 4.825\n"}
+,{"stream_name":"stdout","time":11140.120923122,"data":"    GAN step 800: D -7.471  G 9.574\n"}
+,{"stream_name":"stdout","time":11176.692119378,"data":"    GAN step 1200: D -6.979  G 12.031\n"}
+,{"stream_name":"stdout","time":11213.502447289,"data":"    GAN step 1600: D -6.413  G 13.653\n"}
+,{"stream_name":"stdout","time":11250.150679767,"data":"    GAN step 2000: D -5.937  G 15.009\n"}
+,{"stream_name":"stdout","time":11250.150729852,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":11263.85322705,"data":"    GAN step 400: D -5.704  G 4.508\n"}
+,{"stream_name":"stdout","time":11277.416884046,"data":"    GAN step 800: D -6.490  G 8.468\n"}
+,{"stream_name":"stdout","time":11291.047935852,"data":"    GAN step 1200: D -5.570  G 10.718\n"}
+,{"stream_name":"stdout","time":11304.967898658,"data":"    GAN step 1600: D -5.067  G 12.339\n"}
+,{"stream_name":"stdout","time":11318.69002839,"data":"    GAN step 2000: D -4.778  G 13.802\n"}
+,{"stream_name":"stdout","time":11437.839954408,"data":"  Real-only   val 0.9740 | test acc 0.9660 macro-F1 0.9661 AUC 0.9977\n"}
+,{"stream_name":"stdout","time":11443.401521373,"data":"  VAE reconstructions of test images: MSE 0.0295 | Real-only accuracy on them 0.3680\n"}
+,{"stream_name":"stdout","time":11443.401567613,"data":"  +Quantum    class fidelity 0.388 | pixel SD 0.159\n"}
+,{"stream_name":"stdout","time":11443.401574182,"data":"  +Classical  class fidelity 0.317 | pixel SD 0.176\n"}
+,{"stream_name":"stdout","time":11571.245428753,"data":"  +Classical  val 0.9760 | test acc 0.9650 macro-F1 0.9666 AUC 0.9982\n"}
+,{"stream_name":"stdout","time":11699.104813581,"data":"  +Quantum    val 0.9730 | test acc 0.9740 macro-F1 0.9766 AUC 0.9987\n"}
+,{"stream_name":"stdout","time":11699.10486021,"data":"  unit done in 13.3 min\n"}
+,{"stream_name":"stdout","time":11699.10486697,"data":"\n"}
+,{"stream_name":"stdout","time":11699.104873013,"data":"=== fraction 1.00 | seed 2 ===\n"}
+,{"stream_name":"stdout","time":11737.475770661,"data":"    VAE step 500: loss 840.6\n"}
+,{"stream_name":"stdout","time":11762.780472885,"data":"    VAE step 1000: loss 387.1\n"}
+,{"stream_name":"stdout","time":11787.430086873,"data":"    VAE step 1500: loss 310.1\n"}
+,{"stream_name":"stdout","time":11812.29226109,"data":"    VAE step 2000: loss 268.1\n"}
+,{"stream_name":"stdout","time":11837.427918992,"data":"    VAE step 2500: loss 245.1\n"}
+,{"stream_name":"stdout","time":11862.453893394,"data":"    VAE step 3000: loss 236.4\n"}
+,{"stream_name":"stdout","time":11863.397950611,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":11899.904902773,"data":"    GAN step 400: D -5.844  G 4.671\n"}
+,{"stream_name":"stdout","time":11936.406478129,"data":"    GAN step 800: D -7.468  G 9.750\n"}
+,{"stream_name":"stdout","time":11973.147829893,"data":"    GAN step 1200: D -7.230  G 12.484\n"}
+,{"stream_name":"stdout","time":12009.917099577,"data":"    GAN step 1600: D -6.985  G 14.222\n"}
+,{"stream_name":"stdout","time":12046.400366052,"data":"    GAN step 2000: D -6.758  G 15.851\n"}
+,{"stream_name":"stdout","time":12046.400401927,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":12059.891628239,"data":"    GAN step 400: D -5.332  G 4.196\n"}
+,{"stream_name":"stdout","time":12073.591922792,"data":"    GAN step 800: D -6.713  G 8.402\n"}
+,{"stream_name":"stdout","time":12087.270392744,"data":"    GAN step 1200: D -6.279  G 10.957\n"}
+,{"stream_name":"stdout","time":12100.739478735,"data":"    GAN step 1600: D -6.029  G 13.038\n"}
+,{"stream_name":"stdout","time":12114.31736675,"data":"    GAN step 2000: D -5.878  G 14.499\n"}
+,{"stream_name":"stdout","time":12233.201872277,"data":"  Real-only   val 0.9820 | test acc 0.9670 macro-F1 0.9686 AUC 0.9977\n"}
+,{"stream_name":"stdout","time":12238.644679209,"data":"  VAE reconstructions of test images: MSE 0.0212 | Real-only accuracy on them 0.4670\n"}
+,{"stream_name":"stdout","time":12238.644729136,"data":"  +Quantum    class fidelity 0.532 | pixel SD 0.182\n"}
+,{"stream_name":"stdout","time":12238.644738684,"data":"  +Classical  class fidelity 0.344 | pixel SD 0.195\n"}
+,{"stream_name":"stdout","time":12366.201357823,"data":"  +Classical  val 0.9820 | test acc 0.9740 macro-F1 0.9745 AUC 0.9984\n"}
+,{"stream_name":"stdout","time":12493.468233432,"data":"  +Quantum    val 0.9790 | test acc 0.9710 macro-F1 0.9724 AUC 0.9987\n"}
+,{"stream_name":"stdout","time":12493.468284536,"data":"  unit done in 13.2 min\n"}
+,{"stream_name":"stdout","time":12493.468288768,"data":"\n"}
+,{"stream_name":"stdout","time":12493.468291751,"data":"=== fraction 1.00 | seed 3 ===\n"}
+,{"stream_name":"stdout","time":12530.660592252,"data":"    VAE step 500: loss 2138.1\n"}
+,{"stream_name":"stdout","time":12556.088373751,"data":"    VAE step 1000: loss 618.1\n"}
+,{"stream_name":"stdout","time":12580.748987448,"data":"    VAE step 1500: loss 483.2\n"}
+,{"stream_name":"stdout","time":12605.510354608,"data":"    VAE step 2000: loss 418.6\n"}
+,{"stream_name":"stdout","time":12630.561927848,"data":"    VAE step 2500: loss 387.3\n"}
+,{"stream_name":"stdout","time":12655.570349974,"data":"    VAE step 3000: loss 373.5\n"}
+,{"stream_name":"stdout","time":12656.510948482,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":12692.89582734,"data":"    GAN step 400: D -6.066  G 4.862\n"}
+,{"stream_name":"stdout","time":12729.3338018,"data":"    GAN step 800: D -7.199  G 9.504\n"}
+,{"stream_name":"stdout","time":12765.811076492,"data":"    GAN step 1200: D -6.567  G 11.831\n"}
+,{"stream_name":"stdout","time":12802.121274051,"data":"    GAN step 1600: D -6.049  G 13.264\n"}
+,{"stream_name":"stdout","time":12838.370351432,"data":"    GAN step 2000: D -5.652  G 14.832\n"}
+,{"stream_name":"stdout","time":12838.370393528,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":12852.047323154,"data":"    GAN step 400: D -5.761  G 4.915\n"}
+,{"stream_name":"stdout","time":12865.683051977,"data":"    GAN step 800: D -6.476  G 9.641\n"}
+,{"stream_name":"stdout","time":12879.533746557,"data":"    GAN step 1200: D -5.331  G 12.057\n"}
+,{"stream_name":"stdout","time":12893.26829392,"data":"    GAN step 1600: D -4.822  G 14.246\n"}
+,{"stream_name":"stdout","time":12906.928225417,"data":"    GAN step 2000: D -4.618  G 16.041\n"}
+,{"stream_name":"stdout","time":13025.315885888,"data":"  Real-only   val 0.9790 | test acc 0.9730 macro-F1 0.9748 AUC 0.9983\n"}
+,{"stream_name":"stdout","time":13030.735459248,"data":"  VAE reconstructions of test images: MSE 0.0277 | Real-only accuracy on them 0.3840\n"}
+,{"stream_name":"stdout","time":13030.735499157,"data":"  +Quantum    class fidelity 0.353 | pixel SD 0.159\n"}
+,{"stream_name":"stdout","time":13030.735504934,"data":"  +Classical  class fidelity 0.376 | pixel SD 0.168\n"}
+,{"stream_name":"stdout","time":13158.368936014,"data":"  +Classical  val 0.9810 | test acc 0.9690 macro-F1 0.9668 AUC 0.9983\n"}
+,{"stream_name":"stdout","time":13286.492899296,"data":"  +Quantum    val 0.9750 | test acc 0.9710 macro-F1 0.9695 AUC 0.9989\n"}
+,{"stream_name":"stdout","time":13286.492945636,"data":"  unit done in 13.2 min\n"}
+,{"stream_name":"stdout","time":13286.492953585,"data":"\n"}
+,{"stream_name":"stdout","time":13286.492959079,"data":"=== fraction 1.00 | seed 4 ===\n"}
+,{"stream_name":"stdout","time":13323.83613422,"data":"    VAE step 500: loss 1779.8\n"}
+,{"stream_name":"stdout","time":13349.152330363,"data":"    VAE step 1000: loss 535.9\n"}
+,{"stream_name":"stdout","time":13373.766244218,"data":"    VAE step 1500: loss 425.9\n"}
+,{"stream_name":"stdout","time":13398.569128043,"data":"    VAE step 2000: loss 376.6\n"}
+,{"stream_name":"stdout","time":13423.690269531,"data":"    VAE step 2500: loss 349.0\n"}
+,{"stream_name":"stdout","time":13448.615987848,"data":"    VAE step 3000: loss 340.3\n"}
+,{"stream_name":"stdout","time":13449.552554272,"data":"  training +Quantum\n"}
+,{"stream_name":"stdout","time":13486.519960952,"data":"    GAN step 400: D -5.875  G 5.001\n"}
+,{"stream_name":"stdout","time":13523.221133248,"data":"    GAN step 800: D -7.335  G 10.319\n"}
+,{"stream_name":"stdout","time":13559.836702243,"data":"    GAN step 1200: D -7.018  G 13.421\n"}
+,{"stream_name":"stdout","time":13596.242471134,"data":"    GAN step 1600: D -6.636  G 15.300\n"}
+,{"stream_name":"stdout","time":13632.810992083,"data":"    GAN step 2000: D -6.301  G 17.029\n"}
+,{"stream_name":"stdout","time":13632.811026496,"data":"  training +Classical\n"}
+,{"stream_name":"stdout","time":13646.496871372,"data":"    GAN step 400: D -5.722  G 5.048\n"}
+,{"stream_name":"stdout","time":13660.038150553,"data":"    GAN step 800: D -6.550  G 9.940\n"}
+,{"stream_name":"stdout","time":13673.745755029,"data":"    GAN step 1200: D -5.554  G 12.699\n"}
+,{"stream_name":"stdout","time":13687.692436032,"data":"    GAN step 1600: D -5.025  G 14.781\n"}
+,{"stream_name":"stdout","time":13701.269920496,"data":"    GAN step 2000: D -4.873  G 16.272\n"}
+,{"stream_name":"stdout","time":13819.156533173,"data":"  Real-only   val 0.9780 | test acc 0.9800 macro-F1 0.9792 AUC 0.9990\n"}
+,{"stream_name":"stdout","time":13824.56003484,"data":"  VAE reconstructions of test images: MSE 0.0261 | Real-only accuracy on them 0.3660\n"}
+,{"stream_name":"stdout","time":13824.560079423,"data":"  +Quantum    class fidelity 0.268 | pixel SD 0.155\n"}
+,{"stream_name":"stdout","time":13824.560086334,"data":"  +Classical  class fidelity 0.271 | pixel SD 0.184\n"}
+,{"stream_name":"stdout","time":13950.663888088,"data":"  +Classical  val 0.9810 | test acc 0.9750 macro-F1 0.9754 AUC 0.9977\n"}
+,{"stream_name":"stdout","time":14076.540321261,"data":"  +Quantum    val 0.9790 | test acc 0.9640 macro-F1 0.9644 AUC 0.9982\n"}
+,{"stream_name":"stdout","time":14076.540358114,"data":"  unit done in 13.2 min\n"}
+,{"stream_name":"stdout","time":14076.729924102,"data":"                    test_acc         test_macro_f1         test_macro_auc         test_ece        \n"}
+,{"stream_name":"stdout","time":14076.729972295,"data":"                        mean     std          mean     std           mean     std     mean     std\n"}
+,{"stream_name":"stdout","time":14076.729978696,"data":"fraction condition                                                                                \n"}
+,{"stream_name":"stdout","time":14076.72998334,"data":"0.05     +Classical   0.8106  0.0178        0.8142  0.0221         0.9500  0.0094   0.1165  0.0326\n"}
+,{"stream_name":"stdout","time":14076.729987815,"data":"         +Quantum     0.7968  0.0302        0.7986  0.0337         0.9466  0.0182   0.1292  0.0141\n"}
+,{"stream_name":"stdout","time":14076.729996352,"data":"         Real-only    0.8188  0.0243        0.8209  0.0239         0.9559  0.0074   0.1020  0.0344\n"}
+,{"stream_name":"stdout","time":14076.729999565,"data":"0.10     +Classical   0.8528  0.0255        0.8525  0.0275         0.9695  0.0096   0.0853  0.0274\n"}
+,{"stream_name":"stdout","time":14076.730002472,"data":"         +Quantum     0.8402  0.0228        0.8376  0.0237         0.9657  0.0105   0.0922  0.0250\n"}
+,{"stream_name":"stdout","time":14076.730005478,"data":"         Real-only    0.8552  0.0239        0.8529  0.0274         0.9706  0.0084   0.0994  0.0255\n"}
+,{"stream_name":"stdout","time":14076.73000845,"data":"0.25     +Classical   0.9072  0.0141        0.9059  0.0145         0.9874  0.0043   0.0434  0.0166\n"}
+,{"stream_name":"stdout","time":14076.730011324,"data":"         +Quantum     0.9046  0.0315        0.9054  0.0367         0.9855  0.0093   0.0562  0.0278\n"}
+,{"stream_name":"stdout","time":14076.730023751,"data":"         Real-only    0.9150  0.0163        0.9145  0.0196         0.9906  0.0033   0.0485  0.0125\n"}
+,{"stream_name":"stdout","time":14076.730028725,"data":"1.00     +Classical   0.9680  0.0073        0.9685  0.0066         0.9979  0.0005   0.0155  0.0035\n"}
+,{"stream_name":"stdout","time":14076.7300342,"data":"         +Quantum     0.9688  0.0045        0.9698  0.0049         0.9985  0.0003   0.0119  0.0049\n"}
+,{"stream_name":"stdout","time":14076.730039203,"data":"         Real-only    0.9696  0.0070        0.9705  0.0064         0.9981  0.0006   0.0121  0.0026\n"}
+,{"stream_name":"stdout","time":14076.730043845,"data":"    fraction               comparison  n_seeds  mean_diff  ci95_low  ci95_high  paired_t_p  wilcoxon_p  holm_p\n"}
+,{"stream_name":"stdout","time":14076.730048868,"data":"6       0.05  +Classical vs Real-only        5    -0.0082   -0.0333     0.0169      0.4165      0.4375     1.0\n"}
+,{"stream_name":"stdout","time":14076.730055095,"data":"3       0.05   +Quantum vs +Classical        5    -0.0138   -0.0400     0.0124      0.2176      0.3125     1.0\n"}
+,{"stream_name":"stdout","time":14076.730060305,"data":"1       0.05    +Quantum vs Real-only        5    -0.0220   -0.0565     0.0125      0.1517      0.1875     1.0\n"}
+,{"stream_name":"stdout","time":14076.730064983,"data":"8       0.10  +Classical vs Real-only        5    -0.0024   -0.0214     0.0166      0.7438      0.7500     1.0\n"}
+,{"stream_name":"stdout","time":14076.730070826,"data":"5       0.10   +Quantum vs +Classical        5    -0.0126   -0.0454     0.0202      0.3464      0.4375     1.0\n"}
+,{"stream_name":"stdout","time":14076.730088337,"data":"2       0.10    +Quantum vs Real-only        5    -0.0150   -0.0429     0.0129      0.2097      0.1875     1.0\n"}
+,{"stream_name":"stdout","time":14076.730092537,"data":"0       0.25  +Classical vs Real-only        5    -0.0078   -0.0198     0.0042      0.1443      0.1250     1.0\n"}
+,{"stream_name":"stdout","time":14076.730095972,"data":"9       0.25   +Quantum vs +Classical        5    -0.0026   -0.0317     0.0265      0.8165      0.6250     1.0\n"}
+,{"stream_name":"stdout","time":14076.730099452,"data":"4       0.25    +Quantum vs Real-only        5    -0.0104   -0.0333     0.0125      0.2760      0.2500     1.0\n"}
+,{"stream_name":"stdout","time":14076.730103564,"data":"7       1.00  +Classical vs Real-only        5    -0.0016   -0.0079     0.0047      0.5201      0.5625     1.0\n"}
+,{"stream_name":"stdout","time":14076.730107832,"data":"10      1.00   +Quantum vs +Classical        5     0.0008   -0.0092     0.0108      0.8355      1.0000     1.0\n"}
+,{"stream_name":"stdout","time":14076.73011182,"data":"11      1.00    +Quantum vs Real-only        5    -0.0008   -0.0123     0.0107      0.8558      0.8750     1.0\n"}
+,{"stream_name":"stdout","time":14076.740896156,"data":"                    pixel_std         global_ssim         latent_nn_dist         class_fidelity         recon_fidelity_test         recon_mse_test        \n"}
+,{"stream_name":"stdout","time":14076.740924457,"data":"                         mean     std        mean     std           mean     std           mean     std                mean     std           mean     std\n"}
+,{"stream_name":"stdout","time":14076.74093046,"data":"fraction generator                                                                                                                                        \n"}
+,{"stream_name":"stdout","time":14076.740934568,"data":"0.05     +Classical    0.2295  0.0255      0.5582  0.0199         4.3024  0.4283         0.2988  0.0950              0.1996  0.0927         0.0721  0.0056\n"}
+,{"stream_name":"stdout","time":14076.740938495,"data":"         +Quantum      0.2185  0.0337      0.5911  0.0383         4.1030  0.4854         0.3160  0.1063              0.1996  0.0927         0.0721  0.0056\n"}
+,{"stream_name":"stdout","time":14076.740943089,"data":"0.10     +Classical    0.2100  0.0214      0.5543  0.0160         3.9959  0.3031         0.2670  0.0206              0.1592  0.0151         0.0519  0.0038\n"}
+,{"stream_name":"stdout","time":14076.740946993,"data":"         +Quantum      0.1993  0.0248      0.5951  0.0399         3.7822  0.1958         0.2853  0.0464              0.1592  0.0151         0.0519  0.0038\n"}
+,{"stream_name":"stdout","time":14076.740950642,"data":"0.25     +Classical    0.1937  0.0100      0.5916  0.0118         3.8843  0.3941         0.3568  0.0482              0.2860  0.0436         0.0365  0.0012\n"}
+,{"stream_name":"stdout","time":14076.740955424,"data":"         +Quantum      0.1761  0.0120      0.6402  0.0108         3.6538  0.3567         0.4062  0.0575              0.2860  0.0436         0.0365  0.0012\n"}
+,{"stream_name":"stdout","time":14076.740959673,"data":"1.00     +Classical    0.1811  0.0100      0.6243  0.0102         3.6276  0.3622         0.3670  0.0976              0.4178  0.0636         0.0262  0.0031\n"}
+,{"stream_name":"stdout","time":14076.740963891,"data":"         +Quantum      0.1627  0.0108      0.6639  0.0172         3.3799  0.3454         0.4170  0.1189              0.4178  0.0636         0.0262  0.0031\n"}
+,{"stream_name":"stdout","time":14081.908344317,"data":"done; download the folder /kaggle/working/results_v2\n"}
+,{"stream_name":"stderr","time":14089.134612661,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":14089.134642134,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":14089.28855182,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":14089.288600838,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":14090.095970592,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":14090.241221667,"data":"[NbConvertApp] Writing 1736903 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":14092.839402545,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":14093.541426466,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":14093.541464444,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":14093.542258444,"data":"[NbConvertApp] Writing 491986 bytes to __results__.html\n"}
+]

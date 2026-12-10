@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Does a variational quantum latent generator help brain tumour MRI classification? A parameter-matched two-stage replication with circuit-level diagnostics"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Varghese"
+    given-names: "Jobin"
+    orcid: "https://orcid.org/0000-0001-6770-6014"
+    affiliation: "Villa College"
+repository-code: "https://github.com/jobinvargheset/qlgan-brisc-brain-tumour-replication"
+keywords:
+  - "Quantum machine learning"
+  - "Quantum generative adversarial network"
+  - "Variational quantum circuit"
+  - "Brain tumour MRI"
+  - "Reproducibility"
+preferred-citation:
+  type: article
+  title: "Does a variational quantum latent generator help brain tumour MRI classification? A parameter-matched two-stage replication with circuit-level diagnostics"
+  authors:
+    - family-names: "Varghese"
+      given-names: "Jobin"
+      orcid: "https://orcid.org/0000-0001-6770-6014"
+  status: submitted

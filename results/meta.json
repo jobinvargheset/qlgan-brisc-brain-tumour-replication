@@ -1,0 +1,24 @@
+{
+ "started": "2026-12-05 17:19:26",
+ "device": "cuda",
+ "torch": "2.11.0+cu130",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "fractions": [
+  0.05,
+  0.1,
+  0.25,
+  1.0
+ ],
+ "n_train_pool": 4000,
+ "n_val": 1000,
+ "n_test": 1000,
+ "pennylane_check_max_abs_diff": 4.172325134277344e-07,
+ "smoke": false,
+ "finished": "2026-12-05 19:05:56"
+}

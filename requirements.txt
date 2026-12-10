@@ -1,0 +1,10 @@
+# Runs were made on Kaggle (NVIDIA T4, PyTorch 2.11, CUDA 13.0); circuit analysis on CPU with PyTorch 2.15.
+torch
+torchvision
+pennylane   # only for the optional cross-check of the torch state-vector circuit
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+pillow
